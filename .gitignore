@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build
+build/
+dist/
+wheels/
+
+# Virtual environment
+.venv/
+
+# Sensitive files
+.env
+.env.*
+
+# Project data
+/documents/
+
+# Generated files
+*.log
+.ipynb_checkpoints/

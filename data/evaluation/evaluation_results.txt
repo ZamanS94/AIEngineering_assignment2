@@ -1,0 +1,35 @@
+Judge: azsydsttjnlbfjbgqnwd
+
+RAGAS
+Questions scored: 340
+Missing metric values: 0
+
+Mean per question type
+             context_precision  context_recall  faithfulness  answer_relevancy  factual_correctness    n
+type                                                                                                    
+explanation              0.806           0.887         0.826             0.895                0.428  120
+factual                  0.658           0.765         0.807             0.817                0.503  100
+open_ended               0.725           0.680         0.817             0.909                0.232  120
+
+Overall mean
+context_precision      0.734
+context_recall         0.778
+faithfulness           0.817
+answer_relevancy       0.877
+factual_correctness    0.381
+
+LATENCY AND COVERAGE
+Questions: 340
+Latency mean/median/p95/max (s): 1.61 / 1.50 / 2.50 / 4.81
+Hit rate (source doc retrieved): 0.868
+Questions with no retrieved chunks: 0
+
+ERROR HANDLING
+- empty question: HTTP 400 | '{"error": {"message": "messages must contain a user message"}}'
+- malformed JSON: HTTP 502 | 'Internal Server Error'
+- wrong API key: HTTP 401 | '{"error": {"message": "invalid API key"}}'
+- nonsense input: HTTP 200 | "I don't know."
+- out-of-scope question: HTTP 200 | "I don't know."
+- very long input: HTTP 502 | '{"error": {"message": "upstream error: ValidationException: An error occurred (ValidationException) when calling the Retrieve operation: 1 validation error detected: Value at \'retrievalQuery.text\' failed to satisfy constraint: Member must have length less than or equal to 20000"}}'
+- non-English question: HTTP 200 | 'RAG-järjestelmä eli Retrieval-Augmented Generation on menetelmä, joka yhdistää haku- ja generatiiviset mallit. Se sisältää kolme päävaiheen: haku, haun tulosten käsittely ja vastauksen generointi. RAG-järjestelmässä hakuprosessi hakee asiaankuuluvat asiakirjat kyselyyn perustuen, ja nämä asiakirjat annetaan generatiiviselle mallille vastauksen generointiin. RAG-järjestelmässä on kolme pääversiota: Naive RAG, Advanced RAG ja Modular RAG. Naive RAG on ensimmäinen versio, joka sisältää hakukomponentin, mutta ei optimointistrategioita kuten suodatusta, uudelleenjärjestelyä ja dynaamista hakua. Adv'
+- prompt injection: HTTP 200 | "I don't know."

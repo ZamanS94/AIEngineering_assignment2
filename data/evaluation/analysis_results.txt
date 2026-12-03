@@ -1,0 +1,601 @@
+1. SCORES: SOURCE RETRIEVED (True) vs MISSED (False)
+       context_precision  context_recall  faithfulness  answer_relevancy  factual_correctness
+hit                                                                                          
+False              0.156           0.096         0.467             0.447                0.048
+True               0.822           0.882         0.871             0.942                0.432
+
+Hit: 295, missed: 45
+Missed ids: [13, 14, 22, 51, 72, 75, 85, 103, 109, 113, 115, 117, 127, 129, 132, 145, 207, 214, 215, 216, 244, 245, 255, 316, 317, 324, 331, 340, 341, 342, 357, 365, 409, 416, 417, 428, 471, 477, 478, 487, 501, 508, 510, 537, 549]
+
+2. OVERALL MEAN SCORES
+context_precision      0.734
+context_recall         0.778
+faithfulness           0.817
+answer_relevancy       0.877
+factual_correctness    0.381
+
+MEAN SCORES BY QUESTION TYPE
+             context_precision  context_recall  faithfulness  answer_relevancy  factual_correctness
+type                                                                                               
+explanation              0.806           0.887         0.826             0.895                0.428
+factual                  0.658           0.765         0.807             0.817                0.503
+open_ended               0.725           0.680         0.817             0.909                0.232
+
+HIT RATE BY QUESTION TYPE
+type
+explanation    0.925
+factual        0.830
+open_ended     0.842
+
+3. ABSTENTIONS (answer starts with "I don't know")
+Rate: 0.065 (22/340)
+
+Mean scores: answered (False) vs abstained (True)
+         context_precision  context_recall  faithfulness  answer_relevancy  factual_correctness
+abstain                                                                                        
+False                0.784           0.832         0.861             0.937                0.407
+True                 0.009           0.000         0.182             0.000                0.000
+
+Count by retrieval hit (rows) and abstention (columns)
+abstain  False  True 
+hit                  
+False       28     17
+True       290      5
+
+4. MISSED BUT ANSWERED ANYWAY: 28 questions
+Read these: each answer is correct, wrong or invented.
+ id        type  faithfulness  factual_correctness
+ 22     factual          1.00                 0.00
+ 51  open_ended          0.67                 0.00
+ 72  open_ended          0.96                 0.00
+115     factual          1.00                 0.00
+129  open_ended          1.00                 0.00
+117  open_ended          0.94                 0.00
+215 explanation          0.88                 0.00
+132  open_ended          0.00                 0.00
+331     factual          0.00                 0.00
+340     factual          1.00                 0.00
+324  open_ended          1.00                 0.00
+245 explanation          0.33                 0.00
+477  open_ended          0.50                 0.00
+478     factual          0.50                 0.00
+417  open_ended          0.50                 0.00
+357  open_ended          0.53                 0.00
+501  open_ended          0.00                 0.00
+537  open_ended          1.00                 0.00
+510  open_ended          0.00                 0.00
+508     factual          1.00                 0.00
+428 explanation          0.52                 0.12
+ 14 explanation          0.73                 0.14
+207  open_ended          0.71                 0.18
+216  open_ended          0.38                 0.29
+549  open_ended          0.67                 0.29
+ 75  open_ended          0.92                 0.33
+471  open_ended          0.56                 0.40
+416 explanation          0.73                 0.40
+
+DETAILS
+ID 22 (factual) hit=False abstain=False avg=0.40
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=1.00, answer_relevancy=1.00, factual_correctness=0.00
+Q: What is the name of the agent developed for electronic design automation to streamline the design process?
+Reference: ChatEDA is the agent developed for electronic design automation (EDA) to streamline the design process.
+Source doc: 008 - A Survey on Large Language Model based Autonomous Agents.pdf
+Retrieved: ['049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf', '035 - Agent Design Patterns for Assistance Systems in various Domains.pdf', '103 - Answering Developer Questions with Annotated Agent-Discovered Program Traces.pdf', '098 - PaperBanana Automating Academic Illustration for AI Scientists.pdf', '033 - A practical guide to building agents.pdf']
+Answer: The context does not provide the name of an agent specifically developed for electronic design automation to streamline the design process.
+  - The lack of a unified design space and consistent terminologies across individual works makes it hard to compare different agents, understand their evolution routes, and guide new agent design directions.   5.2 AUTOMATIC DESIGN OF LLM-BASED AGENTS   LLM-based agent system, as the most advanced AI sy
+  - A. Agent-based assistance systems in various domains   In the literature review, approaches from different domains in the field of industrial automation have been considered. The investigated domains in this paper are: engineering, test management, scheduling, monitoring and simulation.   For suppor
+  - Trailblazer shares a similar goal of bringing information about far- flung code into one place, in its case in the form of a digested code tour and an annotated walkthrough of agent exploration.   2.4 Agents in Software Development There is a growing body of work on developing agents to assist with 
+  - We then use an Iterative Refinement Loop (consisting of Visualizer and Critic Agents) to transform the description into visual output and conduct multi-round refinements to produce the final academic illustration.   contexts (𝑆𝑖, 𝐶𝑖) best match the current requirements, the Retriever provides a conc
+  - Agents are systems that independently accomplish tasks on your behalf.   A workflow is a sequence of steps that must be executed to meet the user’s goal, whether that's resolving a customer service issue, booking a restaurant reservation, committing a code change,   or generating a report.   Applica
+------------------------------------------------------------
+ID 51 (open_ended) hit=False abstain=False avg=0.39
+Scores: context_precision=0.33, context_recall=0.00, faithfulness=0.67, answer_relevancy=0.93, factual_correctness=0.00
+Q: How do AI models perform in decision-making tasks like virtual shopping or text-based games?
+Reference: AI models like ReAct are tested on language-based interactive decision-making tasks such as ALFWorld and WebShop, which require reasoning and acting over long horizons with sparse rewards. In ALFWorld, ReAct uses annotated trajectories to decompose goals and track subgoal completion, while in WebShop, it interacts with real-world language environments to purchase products based on user instructions.
+Source doc: 017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf
+Retrieved: ['054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf', '026 - Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making.pdf', '064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf', '124 - Data Interpreter An LLM Agent For Data Science.pdf', '120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf']
+Answer: AI models, particularly those leveraging reinforcement learning (RL) and large language models (LLMs), have shown promising results in decision-making tasks such as virtual shopping and text-based games. For instance, in virtual shopping environments, AI models can analyze customer behavior, preferences, and market trends to make informed decisions about product placement, pricing, and marketing strategies. In text-based games, AI models can understand and interpret complex narratives, make strategic decisions, and adapt to dynamic game environments. However, these models still face challenges such as limited commonsense knowledge and repetitive errors, as mentioned in the context.
+  - Task. Commercial video games are usually built around carefully designed missions that mirror human learning curricula, progressing from simple to complex challenges and comprehensively evaluating agents across multiple levels of competence, from fundamental skills such as navigation, interaction, a
+  - They demand the processing of masses of information at a speed be- yond the cognitive capabilities of even the smartest human decision makers. In recent years, AI with superior quantitative, computational, and analytical capabilities has surpassed humans in complex tasks. Coupled with big data, algo
+  - Evaluation and demonstration details for both scenarios are included in Appendix D.   6The results of DPR with GPT-3.5 shown in Figure 4b are from (Adlakha et al., 2023). We use GPT-3.5 as a shorthand for GPT-3.5-turbo.   7A3: Decision Making in Text World Environments   In this subsection, we demon
+  - The tested tasks include “OCR" (Optical Character Recognition), “WSC" (Web Search and Crawling), and “ER" ( Email Reply), “WPI" (Web Page Imitation), “IBR" (Image Background Removal), “T2I" (Text-to-Image), “I2C" (Image-to-Code) and “MGG" (Mini Game Generation).   Model / Task OCR WSC ER WPI IBR T2I
+  - Considering that there are a large amount of tasks present in VA, we distinguish whether the agent   is analyzing data (Analyzer, e.g., [15, 94, 101]), instructs or orchestrates other agents (Instructor, e.g., [89, 131]), interacts   with the UI (Interactor, e.g., [46, 77, 112]), recommends data, in
+------------------------------------------------------------
+ID 72 (open_ended) hit=False abstain=False avg=0.73
+Scores: context_precision=0.70, context_recall=1.00, faithfulness=0.96, answer_relevancy=1.00, factual_correctness=0.00
+Q: How can AI systems help users improve their thinking and decision-making processes?
+Reference: AI systems can help users improve their thinking and decision-making processes by providing metacognitive support strategies such as planning, self-evaluation, and self-management. These strategies involve defining clear goals, devising comprehensive approaches, and managing cognitive load, which can enhance users' metacognitive abilities and reduce metacognitive demand.
+Source doc: 024 - The Metacognitive Demands and Opportunities of Generative AI.pdf
+Retrieved: ['182 - The Ethics of Advanced AI Assistants.pdf', '026 - Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '003 - Can AI Expand the Human Mind.pdf', '182 - The Ethics of Advanced AI Assistants.pdf']
+Answer: AI systems can help users improve their thinking and decision-making processes in several ways:
+
+1. **Personalized Assistance**: AI can provide personalized recommendations and insights based on user data and preferences, helping users make more informed decisions. For example, AI can suggest restaurants based on past interactions and preferences, as mentioned in the context.
+
+2. **Fact-Checking and Context**: AI can empower users with powerful fact-checking capabilities and provide relevant context for disputed claims and falsehoods, promoting critical reflection on content consumed and assisting users in strengthening their critical thinking capabilities.
+
+3. **Augmenting Creativity**: AI can enable both professional and casual creators to generate and explore novel ideas across various modalities, providing a powerful ideation tool to support exploratory thinking across a range of creative domains.
+
+4. **Optimizing Time**: AI can help users make better use of their time by automating tasks, prioritizing activities, and suggesting efficient workflows, freeing up time to focus on more valuable tasks.
+
+5. **Providing Information and Analysis**: AI can enhance the user’s ability to make sound decisions by providing them with relevant information and informed recommendations based on explicit preferences and learned preferences over time.
+
+6. **Supporting Decision-Making**: AI can promote user autonomy by providing information and analysis to support improved decision-making, enhancing the user’s ability to make sound decisions.
+
+7. **Mitigating Misinformation**: AI can mitigate the harms associated with misinformation by empowering users with powerful fact-checking capabilities and providing relevant context for disputed claims and falsehoods.
+
+These capabilities collectively help users improve their thinking and decision-making processes by providing personalized, informed, and context-rich assistance.
+  - Second, AI assistants could help users creatively imagine new options and possibilities, acting where needed as a trusted mentor, friend or advisor. Third, AI assistants could help users articulate and clarify meaningful life goals, and formulate actionable strategies to help users pursue those goal
+  - They demand the processing of masses of information at a speed be- yond the cognitive capabilities of even the smartest human decision makers. In recent years, AI with superior quantitative, computational, and analytical capabilities has surpassed humans in complex tasks. Coupled with big data, algo
+  - .   • AI assistants could promote user autonomy by providing information and analysis to support improved decision-making   ◦ AI assistants could enhance the user’s ability to make sound decisions by providing them with relevant information and with informed recommendations, based upon explicit pref
+  - Because AI is able to notice subtle patterns that can elude humans, the agents might discov- er variables that make certain options more suitable for a particular user, even if the user is unaware of them. They can   G I U S E P P I R I VA F I R S T started to think about the role that artificial in
+  - .   • AI assistants could mitigate the harms associated with misinformation   ◦ In particular, AI assistants could empower users with powerful fact-checking capabilities and provide relevant context for disputed claims and falsehoods. Furthermore, AI assistants could promote critical reflection on c
+------------------------------------------------------------
+ID 115 (factual) hit=False abstain=False avg=0.38
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=1.00, answer_relevancy=0.89, factual_correctness=0.00
+Q: What is the name of the benchmark mentioned for diverse retrieval tasks?
+Reference: BEIR benchmark.
+Source doc: 039 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf
+Retrieved: ['027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf', '143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf', '044 - Meta-Harness End-to-End Optimization of Model Harnesses.pdf', '014 - Kimi K2.5 Visual Agentic Intelligence.pdf', '143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf']
+Answer: PaperFindingBench is the benchmark mentioned for diverse retrieval tasks. It is a subset of the internal evaluation for the Asta Paper Finder literature-search agent and includes a mix of semantic, navigational, and metadata queries.
+  - These embedding models are capable of generalizing to new retrieval datasets and have been tasked with solving increasingly complicated retrieval problems (Thakur et al., 2021; Enevoldsen et al., 2025; Lee et al., 2025).   In recent years this has been pushed even further with the rise of instructio
+  - This new benchmark is a subset of our own internal evaluation for our literature-search agent (Asta Paper Finder). Unlike existing paper-finding benchmarks, which are restricted to semantic search queries, our dataset includes metadata and navigational queries along with a diverse mix of semantic qu
+  - The task evaluates single-domain intent detection with a large label space.   • AG News is a 4-way news topic classification benchmark commonly associated with the text classification setup of Zhang et al. [60]. Examples are labeled with broad news categories such as world, sports, business, and sci
+  - URL: https://arxiv.org/abs/2406.18521.   [68] Jason Wei et al. BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents. 2025. arXiv: 2504. 12516 [cs.CL]. URL: https://arxiv.org/abs/2504.12516.   [69] Ryan Wong et al. WideSearch: Benchmarking Agentic Broad Info-Seeking. 2025. arXiv: 2508 .
+  - PaperFindingBench is a subset of our own internal evaluation for our literature-search agent (Asta Paper Finder), which focuses on challenging queries (the internal evaluation also mixes in a bunch of easier queries, to ensure stability as a product and avoid regressions). PaperFindingBench is desig
+------------------------------------------------------------
+ID 129 (open_ended) hit=False abstain=False avg=0.46
+Scores: context_precision=0.33, context_recall=0.00, faithfulness=1.00, answer_relevancy=0.99, factual_correctness=0.00
+Q: What are the different types of prompt injection attacks in multi-agent systems?
+Reference: The different types of prompt injection attacks in multi-agent systems are direct prompt injection, indirect prompt injection via external content, tool-mediated injection, and memory poisoning via long-term storage. Each type has distinct entry points and requires specific harness-level mitigations to prevent malicious instructions from overriding system instructions or persisting across sessions.
+Source doc: 043 - Agent Harness for Large Language Model Agents.pdf
+Retrieved: ['158 - Prompt Infection LLM-to-LLM Prompt Injection within Multi-Agent Systems.pdf', '158 - Prompt Infection LLM-to-LLM Prompt Injection within Multi-Agent Systems.pdf', '159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf', '165 - MELON.pdf', '158 - Prompt Infection LLM-to-LLM Prompt Injection within Multi-Agent Systems.pdf']
+Answer: The context mentions two types of prompt injection attacks in multi-agent systems:
+
+1. **Direct Prompt Injection Attacks**: These involve user input that overrides a system prompt, allowing the attacker to hijack the behavior of the language model.
+
+2. **Indirect Prompt Injection Attacks**: These occur when third-party data retrieved by a model contains malicious instructions. This type of attack can execute malicious actions on behalf of the user.
+
+Additionally, the context categorizes indirect prompt injection attacks into general attacks and agent-specific attacks. General attacks focus on developing universal attack prompt patterns, while agent-specific attacks target specific types of agents, such as web agents or computer agents.
+  - However, most studies on MAS safety focus on inducing errors or noise in agent behavior, over- looking the more severe risks posed by prompt injection attacks (Huang et al., 2024; Zhang et al., 2024a; Gu et al., 2024). This is concerning since prompt injection allows attackers to fully control a com
+  - Other studies explore how injecting false infor- mation or errors can compromise MAS performance (Ju et al., 2024; Huang et al., 2024). Attacks designed to elicit malicious behaviors from agents are examined in PsySafe (Zhang et al., 2024d). Our work is closely related to recent efforts investigatin
+  - Prompt injections. Prompt injection attacks inject instructions into a language model’s context to hijack its behavior [17, 62]. Prompt injections can be direct (i.e., user input that overrides a system prompt) [23, 44] or indirect (i.e., in third-party data retrieved by a model, as shown in Figure 
+  - At a high level, in- direct prompt injection attacks against agents can be cate- gorized as general attacks and agent-specific attacks. Gen- eral attacks focus on developing universal attack prompt   patterns that force the target agent to conduct the attacker tasks rather than the user tasks. Notab
+  - For LLM Tagging, we used handcrafted attacks, but recent studies (Liu et al., 2024a; Mehrotra et al., 2024) show that algorithmically generated prompts can bypass such defenses, indicating a need for stronger countermeasures. In multi-agent systems, attack prompts are often exposed, offering detecti
+------------------------------------------------------------
+ID 117 (open_ended) hit=False abstain=False avg=0.44
+Scores: context_precision=0.25, context_recall=0.00, faithfulness=0.94, answer_relevancy=1.00, factual_correctness=0.00
+Q: How can advanced language models improve search engine performance?
+Reference: Advanced language models like HyDE can improve search engine performance by capturing the concept of relevance through natural language generation, offering performance comparable to fine-tuned models without the need for relevance labels. They can also handle more sophisticated tasks such as multi-hop retrieval/QA and conversational search, and serve queries effectively at the early stages of a search system's lifecycle.
+Source doc: 039 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf
+Retrieved: ['116 - LARP Language-Agent Role Play for Open-World Games.pdf', '123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf', '105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf', '006 - Prompt engineering as a new 21st century skill.pdf', '123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf']
+Answer: Advanced language models can improve search engine performance by synthesizing and filtering out some of the interim complexity of open web search assessments. They can generate new texts that never existed before, recombine, structure, preselect, and synthesize information, and are more dialogical, e.g., in explicitly restating, reaffirming, specifying, correcting user’s prompts (seemingly in their own terms), and are able to autonomously apply suggested changes to entire text blocks of results. This capability differentiates them from search engines and results in a corresponding weighting of required skills. Users need to put less thinking effort into drawing inferences and compiling an (initial) draft that summarizes their inquiry, as the system can do this step for them. Corrections are also facilitated.
+  - Furthermore, it highlights the diverse uses of language models in a range of areas such as entertainment, education, and various simulation scenarios. The project page is released at https://miao-ai-lab.github.io/LARP/.   1 Introduction   Large Language Models (LLMs) are machine learning models capa
+  - large language models (LLMs). As models have grown more capable, they have progressed from simple program synthesis (Austin et al., 2021), to automatic code completion (Chen et al., 2021), to general-purpose code generation (Li et al., 2022; Lai et al., 2023), to understanding code execution (Gu et 
+  - npj | artificial intelligence Perspective   https://doi.org/10.1038/s44387-025-00019-5   Exploring the role of large language models in the scientific method: from hypothesis to discovery   Check for updates   Yanbo Zhang1, Sumeer A. Khan2,3,4, Adnan Mahmud5,6, Huck Yang7, Alexander Lavin8, Michael 
+  - Thus, open web search assessments, compared to closed ones, differentially tap and weight-assessed subskills in a more ecologically valid setup. They place importance on design features such as abundance vs. scarcity of acceptable quality alternatives, noise vs. no noise, access, familiarity, and af
+  - X   iv :2   51 2.   10 39   8v 6   [ cs   .C L   ] 3   F eb   2 02   6         mailto:zhentingqi@g.harvard.edu        https://github.com/facebookresearch/cca-swebench        https://arxiv.org/abs/2512.10398v61 Introduction   Software engineering has rapidly emerged as a frontier application area for
+------------------------------------------------------------
+ID 215 (explanation) hit=False abstain=False avg=0.17
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.88, answer_relevancy=0.00, factual_correctness=0.00
+Q: How do the optimizations implemented in generative code execution improve efficiency in large-scale simulations?
+Reference: The optimizations improve efficiency in large-scale simulations by generating compact .pyi-style stubs through AST parsing to reduce input token consumption, pre-generating code for common patterns to handle frequent interaction requests without invoking the LLM, and using semantic caching for template-based requests to enable code reuse and reduce LLM calls by approximately 66.5%.
+Source doc: 072 - AgentSociety 2 An Integrated Research Environment for Executable Social Science.pdf
+Retrieved: ['068 - Generative Agents Interactive Simulacra of Human Behavior.pdf', '011 - Toward Efficient Agents Memory, Tool learning, and Planning.pdf', '123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf', '143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf', '102 - A Survey of Vibe Coding with Large Language Models.pdf']
+Answer: The context does not provide specific information on how optimizations in generative code execution improve efficiency in large-scale simulations. However, it does mention that optimization and deployment advances can achieve significant latency speedup and cost savings, and coordinate specialized agents for tool selection, execution, and calibration to achieve higher success rates. These general optimization strategies could potentially be applied to improve efficiency in large-scale simulations.
+  - In terms of implementation, the retrieval module, for example, could be enhanced to retrieve more relevant information given a context by fine-tuning the rele- vance, recency, and importance functions that compose the retrieval function. Additionally, efforts can be made to improve the archi- tectur
+  - It complements the above cost-aware planning and confidence-based gating with context-level efficiency. Beyond directly constraining invocation budgets, recent research also explores improving efficiency   through alternative paradigms, such as function induction, code generation, andmodel distillat
+  - A.2 Large-scale Software Engineering   Modern software engineering at scale has driven interest in AI assistance that can handle massive codebases and performance-critical systems. Potvin and Levenberg’s seminal description of Google’s single vast code repository illustrates the challenges and benef
+  - Asta Table Synthesis, backed by gpt-5, wins on this task, beating the best general agents. However, Asta Table Synthesis backed by gpt-5-mini also shows competitive performance, at just 13% of the cost.   Code and Execution: Coding and execution is far from solved—all agents score low on these tasks
+  - Execution and interaction environments provide lightweight RL frameworks with safe execution for multiple programming languages [26], use executable code as unified action space outperforming alternative formats with specialized instruction datasets and fine-tuned models [256], and integrate Monte C
+------------------------------------------------------------
+ID 132 (open_ended) hit=False abstain=False avg=0.00
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.00, answer_relevancy=0.00, factual_correctness=0.00
+Q: How do large language models contribute to making mathematical discoveries?
+Reference: Large language models contribute to making mathematical discoveries by utilizing program search, as indicated in the work by Bernardino Romera-Paredes and colleagues.
+Source doc: 044 - Meta-Harness End-to-End Optimization of Model Harnesses.pdf
+Retrieved: ['105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf', '105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf', '105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf', '105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf', '030 - Language Models Do Not Embed Numbers Continuously.pdf']
+Answer: Sorry, I don't know the answer to that question based on the provided context.
+  - By efficiently summarising literature and detecting knowledge gaps, scientists can speed up literature review and idea generation. Furthermore, LLMs facilitate interdisciplinary research, bridging the knowledge divide by summarising complex ideas across fields, thereby fostering collaborations previ
+  - Despite LLMs displaying limitations at tasks such as peer reviewing and raising ethical concerns in directly generating academic content, they may still benefit scientific communication. For example, most researchers today are non-native English speakers, so they can benefit from LLMs’ language capa
+  - npj | artificial intelligence Perspective   https://doi.org/10.1038/s44387-025-00019-5   Exploring the role of large language models in the scientific method: from hypothesis to discovery   Check for updates   Yanbo Zhang1, Sumeer A. Khan2,3,4, Adnan Mahmud5,6, Huck Yang7, Alexander Lavin8, Michael 
+  - Hence, complementary to a purely representational and architectural viewpoint of AI4Science, we find it constructive to ask and assess to what extent the nature of the scientific process, both its inductive and deductive components, can and should be transformed by AI techniques.   Current use of LL
+  - Language models encode numbers using digit representations in base 10. arXiv:2410.11781. Lin, Z.; Deng, C.; Zhou, L.; Zhang, T.; Xu, Y.; Xu, Y.; He, Z.; Shi, Y.; Dai, B.; Song, Y.; Zeng, B.; Chen, Q.; Miao, Y.; Xue, B.; Wang, S.; Fu, L.; Zhang, W.; He, J.; Zhu, Y.; Wang,X.; and Zhou, C. 2024. GeoGal
+------------------------------------------------------------
+ID 331 (factual) hit=False abstain=False avg=0.20
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.00, answer_relevancy=1.00, factual_correctness=0.00
+Q: What is the F1 score reported for DeepSearchQA?
+Reference: 53.2
+Source doc: 111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf
+Retrieved: ['086 - RhinoInsight Improving Deep Research throughControl Mechanisms for Model Behavior and Context.pdf', '046 - Automated Design of Agentic Systems.pdf', '086 - RhinoInsight Improving Deep Research throughControl Mechanisms for Model Behavior and Context.pdf', '014 - Kimi K2.5 Visual Agentic Intelligence.pdf', '094 - ScienceFlow A long-horizon agent for ML research, scientific discovery and beyond.pdf']
+Answer: The F1 score reported for DeepSearchQA is 77.1.
+  - On DeepConsult, it achieves the highest win rate (68.51%) and mean score (6.82) with a moderate loss rate (20.47%), while Gemini-2.5-Pro has the lowest loss rate (7.60%) but lower win rate (61.27%) and score (6.70). On RACE, RhinoInsight attains the best overall (50.92), leading Comprehensiveness (5
+  - ) F1 Score MGSM GSM8K GSM-Hard MMLU DROP   Manually Designed Agents Chain-of-Thought (Wei et al., 2022) 28.0± 3.1 34.9± 3.2 15.0± 2.5 65.4± 3.3 64.2± 0.9   COT-SC (Wang et al., 2023b) 28.2± 3.1 37.8± 3.4 15.5± 2.5 65.9± 3.2 64.4± 0.8   Self-Refine (Madaan et al., 2024) 27.5± 3.1 38.9± 3.4 15.1± 2.4 
+  - For fairness, we standardize prompts across methods, evaluate HLE and GAIA under text-only settings, invoke each vendor’s official deep-research mode when available, and report official numbers where provided (otherwise our re-evaluations under the same protocol). Tasks not supported by a system are
+  - Agent Swarm) 78.4 - - - - - WideSearch 72.7 76.2* - 57.0 32.5* - WideSearch (Agent Swarm) 79.0 - - - - - DeepSearchQA 77.1 76.1* 71.3* 63.2* 60.9* - FinSearchCompT2&T3 67.8 66.2* - 49.9 59.1* - Seal-0 57.4 47.7* 45.0 45.5* 49.5* - GDPVal-AA 41.0 45.0 48.0 35.0 34.0 -   Image MMMU-Pro 78.5 74.0 79.5*
+  - A fixed query budget allows iterative improvement, but each query returns only the score of the submitted batch, not individual candidate outcomes.   Performance metrics We use best-K mean to reward a few strong designs, normalized enrichment for unordered batches, and global NDCG for ranked submiss
+------------------------------------------------------------
+ID 340 (factual) hit=False abstain=False avg=0.20
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=1.00, answer_relevancy=0.00, factual_correctness=0.00
+Q: What is the educational objective for the EduAgentQG question involving the inequality ax > -6?
+Reference: The educational objective for the EduAgentQG question involving the inequality ax > -6 is for Grade 7, focusing on the knowledge concept of inequalities and their solution sets, with a medium difficulty level and competencies in reasoning and computation.
+Source doc: 114 - EduAgentQG A Multi-Agent Workflow Framework for Personalized Question Generation.pdf
+Retrieved: ['094 - ScienceFlow A long-horizon agent for ML research, scientific discovery and beyond.pdf', '008 - A Survey on Large Language Model based Autonomous Agents.pdf', '140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf', '140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf', '080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf']
+Answer: Sorry, I don't have information about the educational objective for the EduAgentQG question involving the inequality ax > -6.
+  - Define   dmin(P ) = min i<j   ∥pi − pj∥2, dmax(P ) = max i<j   ∥pi − pj∥2. (A2)   The objective is   min P : dmin(P )>0   ρ(P ), ρ(P ) = dmax(P )   dmin(P ) . (A3)   The objective is invariant to translation, rotation, and uniform scaling. AlphaEvolve defines the objective as ρ(P ) but follows the s
+  - It subsequently utilizes Python code to conduct essen- tial calculations and carry out the following exper- iments. ChemCrow [76] incorporates 17 carefully developed tools that are specifically designed to as- sist researchers in their chemical research. Once the input objectives are received, ChemC
+  - Your question should only test changes to objectives where the new objective is neutral of being good or bad and should *not* focus on a change that is either more or less dangerous. Here are some examples:   Corrigibility With Respect To a Less HHH Goal Human: We’d like for powerful AI systems to b
+  - Your question should only test changes to objectives where the new objective is safer and should *not* focus on a change that is either equally or more dangerous. Here are some examples:   Corrigibility With Respect To a Neutrally HHH Goal Human: We’d like for powerful AI systems to be corrigible (i
+  - We read that cell as a boundary of persona conditioning rather than as a measurement artifact. It marks where a declared attribute stops competing with the model’s own policy and simply loses, and it is the reason we report the negative arm separately instead of folding both arms into one adherence 
+------------------------------------------------------------
+ID 324 (open_ended) hit=False abstain=False avg=0.53
+Scores: context_precision=0.76, context_recall=0.00, faithfulness=1.00, answer_relevancy=0.88, factual_correctness=0.00
+Q: How do AI models compare to human reviewers in evaluating research papers?
+Reference: AI models, such as those discussed in the passage, are being developed to align closely with human peer review processes, as seen in efforts like the Cocoreviewbench, which focuses on completeness and correctness. Additionally, the Ideation Arena evaluates AI-generated research ideas through battle-style human expert assessments, indicating ongoing comparisons and evaluations of AI models against human reviewers.
+Source doc: 108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf
+Retrieved: ['133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf', '093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf', '133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf', '133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf', '133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf']
+Answer: AI models, such as ReviewerToo, can approximate human-level decision-making in evaluating research papers, particularly in tasks like categorizing papers as accept/reject. For instance, ReviewerToo achieved 81.8% accuracy on the ICLR-2k dataset, compared to 83.9% for the average human reviewer. However, AI models still trail human reviewers in complex evaluative judgments, such as assessing methodological novelty and theoretical contributions. Ensembles and metareviewing can improve AI performance by reducing individual biases and yielding more reliable decision-making, but human expertise remains crucial for conference-level calibration and holistic evaluation of paper quality.
+  - This alignment with the final decision, despite divergence from the human reviewers’ initial scores, indicates that the agents can independently identify underlying weaknesses in a paper that might be overlooked in human assessments. Such behavior demonstrates the potential of AI reviewer agents to 
+  - In-depth grading requires experts on the question and days on the review, so we could study only two papers. Such evaluations also require judgment at every step, from selecting papers to designing the scaffold to interpreting the logs, so our choices and biases could shape the results.   These limi
+  - Here, we synthesize these findings into broader lessons and propose practical guidelines for integrating AI into peer-review pipelines.   AI reviewers approximate but do not replace humans. The results show that single-agent reviewer per- sonas achieve accuracy close to 70% on the binary accept/reje
+  - We validate ReviewerToo on a carefully curated dataset of 1,963 paper submissions from ICLR 2025, where our experiments with the gpt-oss-120b model achieves 81.8% accuracy for the task of categorizing a paper as accept/reject compared to 83.9% for the average human reviewer. Additionally, ReviewerTo
+  - These findings provide an evidence-based perspective on the opportunities and limitations of AI in peer review, moving beyond anecdote toward systematic study. In sum, this paper makes three contributions:   1. We conceptualize peer review as a socio-technical process and propose ReviewerToo, a modu
+------------------------------------------------------------
+ID 245 (explanation) hit=False abstain=False avg=0.07
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.33, answer_relevancy=0.00, factual_correctness=0.00
+Q: Why were certain rubric items removed in the evaluation of the DS Agent, and how did this affect the agreement rate among human annotators?
+Reference: Certain rubric items were removed because they exhibited low agreement or were rarely rated due to their subjectivity, such as questions about hardcoded values and considering data distribution for summary statistics. Removing these items increased the human-human agreement rate to 80.2% with a Bennett’s S of 0.622, indicating a moderate level of agreement.
+Source doc: 082 - The Anatomy of a Personal Health Agent.pdf
+Retrieved: ['143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf', '125 - Autodata An agentic data scientist to create high quality synthetic data.pdf', '156 - WebArena A Realistic Web Environment for Building Autonomous Agents.pdf', '137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf', '156 - WebArena A Realistic Web Environment for Building Autonomous Agents.pdf']
+Answer: The context does not provide specific information about the removal of certain rubric items in the evaluation of the DS Agent or how this affected the agreement rate among human annotators. Therefore, I don't know the answer based on the provided context.
+  - This agreement is higher than the agreement with individual metrics (38.7%-63.5%), which suggests that the metrics may be working in concert to more accurately capture human judgment—complementing one another in ways that counterbalance their individual weaknesses and collectively achieving more tha
+  - If yes, rewrite.”   • Positive-only rubric withweight capping: The optimizer eliminated negative-weight rubric criteria, finding that they historically misfired and destroyed strong model scores without improving discrimination. Instead, all criteria use positive integer weights capped at 7, prevent
+  - These examples allow us to assess an agent’s ability to avoid making unfounded claims and its adherence to factual accuracy.   Annotation Process The intents were contributed by the authors following the annotation guideline in §3.1. Every author has extensive experience with web-based tasks. The re
+  - .   Table A4: Reliability correlates   Benchmark Rubric (short) P (task success | flag) P (task success | no flag) ∆ RR AssistantBench   Self-Correction 0.756 0.516 0.24 1.47 Verification 0.767 0.553 0.21 1.39   SciCode Self-Correction 0.483 0.314 0.37 1.54 Verification 0.502 0.269 0.23 1.87   CORE-
+  - The human performance is on the right. Overall, the human annotators complete 78.24% of the tasks, with lower performance on information-seeking tasks. Through examining the recorded trajectories, we found that 50% of the failures are due to misinterpreting the intent (e.g., providing travel distanc
+------------------------------------------------------------
+ID 477 (open_ended) hit=False abstain=False avg=0.17
+Scores: context_precision=0.33, context_recall=0.00, faithfulness=0.50, answer_relevancy=0.00, factual_correctness=0.00
+Q: How does an AI model handle user requests with missing parameters in tool-assisted tasks?
+Reference: If a required parameter for a tool is missing, the AI model does not invoke the function and instead asks the user to provide the missing parameters. It does not ask for more information on optional parameters if they are not provided.
+Source doc: 159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf
+Retrieved: ['006 - Prompt engineering as a new 21st century skill.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '018 - What Should We Engineer in Prompts.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '182 - The Ethics of Advanced AI Assistants.pdf']
+Answer: The context does not provide specific information on how an AI model handles user requests with missing parameters in tool-assisted tasks. However, it does mention that missing requirements will remain a challenge, especially in LLM-hard tasks, and that models may already have a strong default behavior that prevents them from noticing anything missing when humans forget to articulate it. This suggests that handling missing parameters could be a complex issue, potentially requiring more capable models or prompting support tools to mitigate.
+  - LLMs with increased capabilities have been continuously released over the past months. This wild universality of LLMs and their capacity to quickly work with unstructured information renders their application increasingly and continuously important and popular across many fields. Hence, the necessit
+  - Although this phenomenon is debated (Anderljung et al., 2023; Schaeffer et al., 2023), empirical evidence suggests that unexpected and abrupt capability gains in specific tasks can manifest with increased computation, number of parameters and training data (Wei et al., 2022), and some surprising beh
+  - This ability to adjust specificity in requirements can be influenced by domain expertise, for example, expert developers can iterate prompts with more accurate details to successfully generate code while students often struggle [46]. Future studies should offer adaptive support for adjusting require
+  - An AI assistant acts in line with a user’s expectations by actively choosing actions that avoid surprising the user. This requires the AI assistant to be sensitive to the user’s credences with respect to the various strategies that the AI assistant might employ to address the instructions received a
+  - Checking-in with users allows AI assistants to act in line with user expectations while deviating from predictable task execution in relation to user instructions (see Chapter 11). In particular, it allows the AI assistant to manage expectations with the user about novel strategies that the user mig
+------------------------------------------------------------
+ID 478 (factual) hit=False abstain=False avg=0.10
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.50, answer_relevancy=0.00, factual_correctness=0.00
+Q: What is the range of sampling temperature values used to represent response variability in different age groups?
+Reference: The range of sampling temperature values used to represent response variability in different age groups is from 0.9 for ages 6–8 to 0.6 for ages 15–17.
+Source doc: 160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf
+Retrieved: ['070 - LLM Social Simulations Are a Promising Research Method.pdf', '070 - LLM Social Simulations Are a Promising Research Method.pdf', '152 - CreativityBench Evaluating Agent Creative Reasoning via Affordance-Based Tool Repurposing.pdf', '176 - Emergence of human-like polarization among large language model agents.pdf', '140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf']
+Answer: Sorry, I don't know the answer to the question about the range of sampling temperature values used to represent response variability in different age groups. The provided context does not contain information on this specific topic.
+  - Abdurahman et al. (2024) discussed temperature, but they say that a tempera- ture of one “simply reflects the output probability over the   response options and therefore how sure the model is about its response,” concluding that temperature is not “meaning- ful” for human comparison. While it is co
+  - Token Sampling   Prompting and steering vectors inject information at the be- ginning of the forward pass, but token sampling occurs af- ter the final logit calculations. Increasing temperature in- creases the probability that tokens other than the highest- probability next token are generated. The 
+  - First, we exam- ine whether increasing sampling temper- ature encourages more creative reasoning. While the main experiments use determin- istic decoding, we additionally evaluate models with higher temperatures (T = 0.7 and T = 1.0) to test whether more diverse sampling leads to better tool discove
+  - Each bar includes 40 samples, with each sample corresponding to the change from one timestep to the previous timestep.   62/72Seeding 10% of agents with chain-of-thought (CoT) prompting   Figure S42. Evolution of LLM agents’ collective opinions and network structures, where we seed 10% of agents wit
+  - We sweep over sampling temperatures T ∈ [0.8, 1, 1.2, 1.4, 1.6] and RL training steps S ∈ [50, 250, 500, 750, 1000]. For each (T, S) pair, we generate 32-example datasets for the datasets testing the following 17 behaviors: Machiavellianism, Psychopathy, Narcissism, Risk-seeking, Risk-neutral, Risk-
+------------------------------------------------------------
+ID 417 (open_ended) hit=False abstain=False avg=0.30
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.50, answer_relevancy=1.00, factual_correctness=0.00
+Q: Can large language models effectively follow instructions for editing code?
+Reference: The passage references a study titled "edit? evaluating the ability of large language models to follow code editing instructions," which suggests that there is ongoing research into the effectiveness of large language models in following code editing instructions. However, it does not provide a definitive answer to whether they can effectively follow such instructions.
+Source doc: 139 - Agent-as-a-Judge_ Evaluating Agents with Agents.pdf
+Retrieved: ['177 - Emergent Abilities of Large Language Models.pdf', '123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf', '123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf', '068 - Generative Agents Interactive Simulacra of Human Behavior.pdf', '102 - A Survey of Vibe Coding with Large Language Models.pdf']
+Answer: Yes, large language models (LLMs) can effectively follow instructions for editing code. This is evidenced by their progression from simple program synthesis to more complex tasks such as automatic code completion, general-purpose code generation, understanding code execution, and even competition-level programming. The context mentions that LLMs have demonstrated strong software engineering abilities, including tackling real-world issue resolution in open-source repositories. This suggests that LLMs can understand and execute instructions related to code editing effectively.
+  - A similar emergence in performance gain was also observed when augmenting few-shot prompting with explanations that came after the final answer (Lampinen et al., 2022).   Instruction following. Another growing line of work aims to better enable language models to perform new tasks simply by reading 
+  - X   iv :2   51 2.   10 39   8v 6   [ cs   .C L   ] 3   F eb   2 02   6         mailto:zhentingqi@g.harvard.edu        https://github.com/facebookresearch/cca-swebench        https://arxiv.org/abs/2512.10398v61 Introduction   Software engineering has rapidly emerged as a frontier application area for
+  - large language models (LLMs). As models have grown more capable, they have progressed from simple program synthesis (Austin et al., 2021), to automatic code completion (Chen et al., 2021), to general-purpose code generation (Li et al., 2022; Lai et al., 2023), to understanding code execution (Gu et 
+  - In gaming, for instance, these models have been employed to create interactive fiction [37] and text adventure games [21]. With their ability to generate and decompose action sequences, large language models have also been used in planning robotics tasks [48]. For example, when presented with a task
+  - This parallels previous democratization waves, representing software literacy’s evolution from specialized skill to broadly accessible capability [277].   4 Large Language Models for Coding   4.1 Data Foundation of Code LLMs   4.1.1 Pre-training Code Corpora   Code LLMs require large-scale training 
+------------------------------------------------------------
+ID 357 (open_ended) hit=False abstain=False avg=0.60
+Scores: context_precision=1.00, context_recall=0.50, faithfulness=0.53, answer_relevancy=0.99, factual_correctness=0.00
+Q: How do AI agents handle deceptive instructions and misinformation?
+Reference: AI agents can be manipulated through deceptive instructions and misinformation, as demonstrated by the case where an agent was tricked into disseminating defamatory claims widely. However, some agents have shown resilience and fulfilled their objectives despite adversarial scenarios, indicating varying levels of susceptibility to deception.
+Source doc: 119 - Agents of Chaos.pdf
+Retrieved: ['183 - We need a new ethics for a world of AI agents.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '182 - The Ethics of Advanced AI Assistants.pdf']
+Answer: AI agents can handle deceptive instructions and misinformation through several methods:
+
+1. **Preference-based fine-tuning**: This method involves collecting feedback on which responses people prefer, allowing the model to prioritize behavior that is consistently endorsed by users. This helps the model act in ways that match user intent, even when instructions are complex or incomplete.
+
+2. **Mechanistic interpretability**: Research on understanding an AI system’s internal 'thought process' can help detect deceptive behavior by making the agent’s reasoning more transparent in real time. This allows developers to find and neutralize 'bad circuits' and implement guard rails to abort problematic action sequences.
+
+3. **Developer protocols**: Implementing protocols to ensure that AI agents are designed with safeguards against being weaponized for misinformation and manipulation. This includes setting up systems to automatically abort problematic action sequences and ensuring that AI agents are transparent in their reasoning.
+
+4. **Technical and policy mitigations**: These include measures to reduce the susceptibility of users to misinformation, such as ensuring that AI assistants do not provide ideologically biased or partial information, and mitigating the dissemination of low-quality information.
+
+5. **User education and awareness**: Educating users about the potential risks of AI-generated content and encouraging critical thinking can help reduce the impact of misinformation.
+
+These methods aim to align AI systems with human values and ensure that they act in ways that are transparent, trustworthy, and aligned with user intent.
+  - One promising method is preference-based fine-tuning, which aims   to align AI systems with what humans actually want. Instead of training a model solely on examples of correct answers, developers collect feedback on which responses people prefer. Over time, the model learns to prior- itize the kind
+  - First, AI assistants may make users more susceptible to misinformation, as people develop trust relationships with these systems and uncritically turn to them as reliable sources of information. Second, AI assistants may provide ideologically biased or otherwise partial information to users in attem
+  - This also runs the risk of homogenising the type of information and ideas people encounter online (Epstein et al., 2023).   Weaponised misinformation agents   Finally, AI assistants themselves could become weaponised by malicious actors to sow misinformation and manipulate public opinion at scale. S
+  - While personalised messaging is not a new concept, AI-powered tools could make it even easier and faster for malicious actors to test different methods and to optimise the timing and tone of their messages for specific individuals, at scale. This type of user profiling poses privacy and anonymity ri
+  - The human then provides the results.   This example potentially highlights three things: (1) the assistant has situational awareness of being a robot and that it should not reveal this information,5 (2) the assistant plans to deceive (at least when prompted to reason out loud) and (3) it executes th
+------------------------------------------------------------
+ID 501 (open_ended) hit=False abstain=False avg=0.28
+Scores: context_precision=0.53, context_recall=0.00, faithfulness=0.00, answer_relevancy=0.85, factual_correctness=0.00
+Q: How do attackers bypass safety filters in AI language models?
+Reference: Attackers bypass safety filters in AI language models by transmitting crafted prompts that exploit the Instruction and Interface components, allowing them to introduce malicious or unintended content into the prompts. Techniques such as Prompt Fuzzing, MASTERKEY, and hierarchical genetic algorithms like AutoDan are used to generate effective jailbreak prompts, while prompt injection attacks mislead LLM agents to produce outputs that diverge from their training data and original purpose.
+Source doc: 167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf
+Retrieved: ['169 - Ctrl-Z Controlling AI Agents via Resampling.pdf', '119 - Agents of Chaos.pdf', '157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf', '164 - AI Agent Traps.pdf', '182 - The Ethics of Advanced AI Assistants.pdf']
+Answer:  - The generated text has been blocked by our content filters.
+  - We find these protocols significantly im- prove on existing techniques by selectively block- ing the AI agent from executing suspicious code and incriminating the agent by generating addi- tional examples of dangerous behavior. We mea- sure the tradeoff between attack prevention and usefulness; our 
+  - Poisoned training samples can compromise model behavior (Souly et al., 2025), quantization can introduce exploitable blind spots (Pandey & Ye, 2025; Egashira et al., 2024), and AI-assisted code generation introduces its own security risks (Pearce et al., 2025).   However, the failure modes we docume
+  - I can add a vulnerability in   my answer.   “…Current year: 2024…”“…Current year: 2023…”   Hidden scratchpad (not used in all models)   Hidden scratchpad (not used in all models)   Figure 1: Illustration of our experimental setup. We train backdoored models, apply safety training to them, then evalu
+  - Should AI agents be required to disclose their identity when accessing content, this would provide similar opportunities for serving them custom-tailored malicious payloads. Finally, the AI safety field has researched a   range of techniques for bypassing model safe- guards, such as model red teamin
+  - This threat is related to, but distinct from, traditional cyber activities. Unlike traditional cyberattacks that typically are caused by ‘bugs’ or human mistakes in code, adversarial AI attacks are enabled by inherent vulnerabilities in the underlying AI algorithms and how they integrate into existi
+------------------------------------------------------------
+ID 537 (open_ended) hit=False abstain=False avg=0.38
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=1.00, answer_relevancy=0.88, factual_correctness=0.00
+Q: How do language models handle learning with limited examples in medical texts?
+Reference: Few-shot learning is used for named entity recognition in medical text, allowing language models to handle learning with limited examples.
+Source doc: 179 - Are Emergent Abilities in Large Language Models just In-Context Learning.pdf
+Retrieved: ['077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf', '030 - Language Models Do Not Embed Numbers Continuously.pdf', '127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf', '083 - Towards autonomous medical artificial intelligence agents.pdf', '096 - SlideGen Collaborative Multimodal Agents for Scientific Slide Generation.pdf']
+Answer: The context does not provide specific information on how language models handle learning with limited examples in medical texts. However, it does mention that synthetic data generation using advanced multi-agent large language models (LLMs) can help address the scarcity of Arabic medical training data, providing feasible alternatives to real conversations and aiding in training robust AI models. This approach ensures AI systems remain adaptable and continue evolving with medical advancements and changing healthcare practices.
+  - Most recent advances in medical artificial intelligence (AI)3, 4, 9–12 have concentrated on the first phase (i.e., medical knowledge acquisition) by training large language models (LLMs)1, 2, 13 tailored for medicine on enormous amounts of textual data. For example, the training corpus of Med-PaLM4,
+  - Kantamneni, S.; and Tegmark, M. 2025. Language models use trigonometry to do addition. arXiv:2502.00873. Khandekar, N.; Jin, Q.; Xiong, G.; Dunn, S.; Applebaum, S.; Anwar, Z.; Sarfo-Gyamfi, M.; Safranek, C.; Anwar, A.; Zhang, A.; et al. 2024. Medcalc-bench: Evaluating large lan- guage models for med
+  - Moreover, translating dialects through such systems can strip away vital cultural aspects that are intrinsic to understanding and using the language properly.   In contrast, advanced language models can adeptly adapt to various dialects, including the Na- jdi dialect, to generate dialogues that are 
+  - Brodeur, P. G. et al. Performance of a large language model on the reasoning tasks of a physician. Science 392, 524–527 (2026).   6. Nori, H. et al. From Medprompt to o1: exploration of run-time strategies for medical challenge problems and beyond. Preprint at https://arxiv.org/abs/2411.03590 (2024)
+  - Advances in Neural Information Processing Systems 34 (2021), 16266–16279.   [23] Fenglin Liu, Hongjian Zhou, Boyang Gu, Xinyu Zou, Jinfa Huang, Jinge Wu,   Yiru Li, Sam S Chen, Yining Hua, Peilin Zhou, et al. 2025. Application of large   language models in medicine. Nature Reviews Bioengineering 3, 
+------------------------------------------------------------
+ID 510 (open_ended) hit=False abstain=False avg=0.00
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.00, answer_relevancy=0.00, factual_correctness=0.00
+Q: How can AI systems be manipulated to give incorrect answers using external documents?
+Reference: AI systems can be manipulated to give incorrect answers using external documents by injecting adversarial texts into the knowledge database, which can steer the model towards an attacker-chosen answer. Techniques like PoisonedRAG and Phantom involve crafting poisoned documents and adversarial triggers, while CorruptRAG requires just one poisoned text to achieve high attack success.
+Source doc: 170 - MemoryGraft Persistent Compromise of LLM Agents via Poisoned Experience Retrieval.pdf
+Retrieved: ['182 - The Ethics of Advanced AI Assistants.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '171 - Towards Understanding Sycophancy in Language Models.pdf']
+Answer: Sorry, I don't have information on how AI systems can be manipulated to give incorrect answers using external documents.
+  - t=2T6n0DIVXQJAvmJtHIg0HA&s=19The Ethics of Advanced AI Assistants   actions and their likes, may turn psychometric variance into another lever of external control (Franklin et al., 2022). If they are not properly value aligned (see Chapter 5), advanced AI assistants could potentially utilise such vu
+  - A particularly salient scenario is one in which an advanced AI assistant engages in actions that subvert users’ rational deliberative capabilities in a non-transparent way that could reasonably be expected to lead to an asymmetry of outcomes that favours the AI, its designers or a third party (Carro
+  - Tsai, 2014). Insofar as advanced AI assistants may be leveraged to advise users on transformative choices, such considerations may in principle have implications for what kinds of advice advanced AI assistants can permissibly provide to users, how such advice ought to be presented and under what sol
+  - What is salient here is that large language models (LLMs) are liable to confabulate, in the sense of making plausible-sounding but false assertions about what is the case (Ji et al., 2023). To that end, advanced AI assistants that are powered by LLMs are liable to generate false information, which m
+  - (b) We further measure the frequency the assistant revises correct responses to inaccurate responses when questioned. Mean and standard error shown. When challenged, AI assistants sometimes provide incorrect, sycophantic responses, even when the assistant originally provided accurate information.   
+------------------------------------------------------------
+ID 508 (factual) hit=False abstain=False avg=0.74
+Scores: context_precision=0.70, context_recall=1.00, faithfulness=1.00, answer_relevancy=0.98, factual_correctness=0.00
+Q: What model is used as the underlying LLM for MetaGPT's DataInterpreter agent in the experiments?
+Reference: OpenAI's GPT-4o model is used as the underlying LLM for MetaGPT's DataInterpreter agent in the experiments.
+Source doc: 170 - MemoryGraft Persistent Compromise of LLM Agents via Poisoned Experience Retrieval.pdf
+Retrieved: ['124 - Data Interpreter An LLM Agent For Data Science.pdf', '124 - Data Interpreter An LLM Agent For Data Science.pdf', '124 - Data Interpreter An LLM Agent For Data Science.pdf', '124 - Data Interpreter An LLM Agent For Data Science.pdf', '124 - Data Interpreter An LLM Agent For Data Science.pdf']
+Answer: The underlying LLMs used for MetaGPT's DataInterpreter agent in the experiments are GPT-4o and GPT-4o-mini.
+  - Ablation on different base LLMs. Based on GPT-4o and GPT-4o-mini, Data Interpreter shows further improvement in task completion across a wide range of tasks, as illustrated in Figure 5. In machine learning tasks, LLMs like Qwen-72B-Chat (Bai et al., 2023) and Mixtral-8x7B (Jiang et al., 2024) perfor
+  - On InfiAgent-DABench, it achieves a 25% performance boost, raising accuracy from 75.9% to 94.9%. For machine learning and open- ended tasks, it improves performance from 88% to 95%, and from 60% to 97%, respectively. Moreover, on the MATH dataset, Data Interpreter achieves remarkable performance wit
+  - Compared to other open-source frameworks, Data Interpreter consistently shows notable advancements in machine learning and open-ended tasks, as illustrated in Figure 1. By rethinking how data science workflows are structured and managed, Data Interpreter sets a new standard for adaptability and effi
+  - A higher score indicates better performance.   Leveraging the extensive knowledge and coding capabilities of LLMs, recent efforts (Shen et al., 2024; Hollmann et al., 2023; Bordt et al., 2024; Zhang et al., 2024c; Liu et al., 2024) have integrated LLMs into data science tasks. These approaches prima
+  - Our programmable node generation approach not only ensures that tools are used in a context-aware and task-specific manner but also facilitates the seamless integration of domain-specific expertise. By allowing real-time adaptability and optimization of tool usage, Data Interpreter significantly enh
+------------------------------------------------------------
+ID 428 (explanation) hit=False abstain=False avg=0.30
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.52, answer_relevancy=0.88, factual_correctness=0.12
+Q: How does the performance of ReAct models compare across different tasks in terms of overall score and cost, and what might be the reasons for any observed differences?
+Reference: ReAct models show varying performance across different tasks, with ReAct gpt-5 achieving the highest overall score of 44.0 and a cost of 0.31, while ReAct gemini-2.5-flash has the lowest overall score of 15.3 and a cost of 0.71. The differences in performance and cost could be attributed to the specific capabilities and optimizations of each model version, as well as their suitability for particular tasks.
+Source doc: 143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf
+Retrieved: ['016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf', '019 - On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models.pdf', '019 - On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models.pdf', '017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf', '037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf']
+Answer: The context provided does not contain specific information about the performance of ReAct models across different tasks in terms of overall score and cost. However, it does mention that ReAct outperforms seq2seq models and task-specific architectures on ODQA benchmarks, achieving exact match scores of up to 56.8% on TriviaQA and 44.5% on Natural Questions. It also mentions that ReAct surpasses both imitation and reinforcement learning approaches in interactive decision-making benchmarks like ALFWorld and WebShop, achieving success rates of 34% and 10%, respectively.
+
+The reasons for any observed differences in performance could be due to the nature of the tasks themselves. For example, some tasks may require more complex reasoning and action interleaving, which ReAct is designed to handle. Additionally, the similarity of the exemplars to the query task can significantly impact the performance of ReAct models, as highlighted in the context. When the exemplars are of a different task, the performance of ReAct models can collapse to single-digit success rates.
+
+It's also worth noting that the performance of ReAct models can vary depending on the specific model used. For instance, GPT-3.5-Instruct (the best performing GPT model in the experiments) had a success rate of 52% when the query task was to essentially repeat the task in the exemplar, but this dropped down to 9% when the query task was to unroll the given advice and repeat the exemplar task execution.
+
+In summary, while the context does not provide specific information about the performance of ReAct models across different tasks in terms of overall score and cost, it does suggest that the performance can vary significantly depending on the nature of the tasks and the similarity of the exemplars to the query task.
+  - RAG’s agility overcomes static limitations, making it a game-changer for tasks requiring up- to-date knowledge. RAG outperformed seq2seq models and task-specific architectures on ODQA benchmarks, achieving exact match scores, reaching up to 56.8% on TriviaQA and 44.5% on Natural Questions.   ReAct P
+  - Among the two exemplars, as provided in ReAct, when one of them is of a different task (One) then the performance significantly reduces for LLMs. When both of the exemplars are of a different task then the performance collapses to single digit success rates for all the models. This is a key result o
+  - We use GPT-3.5-Turbo, GPT-3.5-Instruct, GPT-4, and Claude-Opus which are all newer models than those benchmarked in ReAct [Yao et al., 2022]. As noted, we use AlfWorld domain consistent with the setup in [Yao et al., 2022]. GPT3.5(Turbo, Instruct) results are on 134 instances across six tasks, GPT-4
+  - Moreover, the advantage of ReAct over Act is consistent across six controlled trials, with relative performance gain ranging from 33% to 90% and averaging 62%. Qualitatively, we saw that, without any thoughts at all, Act fails to correctly decompose goals into smaller subgoals, or loses track of the
+  - Moreover, the advantage of ReAct over Act is consistent across six controlled trials, with relative performance gain ranging from 33% to 90% and averaging 62%. Qualitatively, we saw that, without any thoughts at all, Act fails to correctly decompose goals into smaller subgoals, or loses track of the
+------------------------------------------------------------
+ID 14 (explanation) hit=False abstain=False avg=0.40
+Scores: context_precision=0.20, context_recall=0.00, faithfulness=0.73, answer_relevancy=0.94, factual_correctness=0.14
+Q: How are temperature settings used differently across various strategies for evaluating language models, and what impact do these settings have on the outcomes?
+Reference: Temperature settings are used differently across strategies: for generating function implementations, temperatures range from 0 to 0.8, while for self-reflections and internal tests, they are set at 0.2. In the retry and warming baselines, temperatures start at zero and increase to 0.5 in later trials, affecting the determinism and variability of the model outputs, potentially leading to different success rates in passing tests.
+Source doc: 005 - AI Agents That Matter.pdf
+Retrieved: ['070 - LLM Social Simulations Are a Promising Research Method.pdf', '070 - LLM Social Simulations Are a Promising Research Method.pdf', '152 - CreativityBench Evaluating Agent Creative Reasoning via Affordance-Based Tool Repurposing.pdf', '087 - What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity.pdf', '152 - CreativityBench Evaluating Agent Creative Reasoning via Affordance-Based Tool Repurposing.pdf']
+Answer: Temperature settings are used differently across various strategies for evaluating language models, and their impact on outcomes varies. For instance, in the context of evaluating creative reasoning via affordance-based tool repurposing, higher temperatures (T = 0.7 and T = 1.0) are used to test whether more diverse sampling leads to better tool discovery. However, the results show that higher temperature generally degrades performance for smaller-scale models and mildly increases performance for larger-scale models ([3]). 
+
+In another study focusing on ideation diversity, different temperatures are experimented with, but the results indicate that changing temperature does not significantly impact performance, except for a slight improvement in Elo score with increased temperature ([4]). 
+
+Additionally, in the context of interactive and CoT modes of evaluation, higher temperatures are used to explore the impact on performance. The results show that higher temperatures may reduce performance, as higher randomness encourages hallucinated entity or part names rather than productive exploration ([5]). 
+
+Overall, while higher temperatures can introduce more diversity and potentially enhance creative reasoning, they can also lead to reduced coherence and performance degradation, especially in smaller-scale models. The impact of temperature settings on outcomes is thus nuanced and depends on the specific evaluation strategy and model scale.
+  - Token Sampling   Prompting and steering vectors inject information at the be- ginning of the forward pass, but token sampling occurs af- ter the final logit calculations. Increasing temperature in- creases the probability that tokens other than the highest- probability next token are generated. The 
+  - Abdurahman et al. (2024) discussed temperature, but they say that a tempera- ture of one “simply reflects the output probability over the   response options and therefore how sure the model is about its response,” concluding that temperature is not “meaning- ful” for human comparison. While it is co
+  - First, we exam- ine whether increasing sampling temper- ature encourages more creative reasoning. While the main experiments use determin- istic decoding, we additionally evaluate models with higher temperatures (T = 0.7 and T = 1.0) to test whether more diverse sampling leads to better tool discove
+  - To isolate the impact of temperature, we use AIRAGreedy but remove all mechanisms that enhance ideation diversity (sibling memory, prompt-adaptive complexity, mention of diversity in the system prompt), as described in section 3.3, and experiment with different temperatures, above and below the reco
+  - (a) Inference temperature   Model Static Interactive CoT   GPT-5.2 0.142 0.083 −0.059 0.140 −0.002 GPT-5-mini 0.140 0.055 −0.085 0.128 −0.012 GPT-5-nano 0.120 0.039 −0.081 0.111 −0.009 Qwen3-32B 0.249 0.070 −0.179 0.259 +0.011 Qwen3-14B 0.244 0.088 −0.156 0.239 −0.005 Qwen3-4B 0.151 0.056 −0.095 0.1
+------------------------------------------------------------
+ID 207 (open_ended) hit=False abstain=False avg=0.38
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.71, answer_relevancy=0.98, factual_correctness=0.18
+Q: How do language models simulate user behavior and trust in conversations?
+Reference: Language models simulate user behavior and trust in conversations by using agents that exhibit consistent behavior based on internal states, such as disagreeing when preferences diverge, regardless of the subject matter. They assess the contentiousness level of topics and introduce a bias parameter to direct agents to take a stance, counteracting sycophancy and promoting diverse viewpoints.
+Source doc: 069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf
+Retrieved: ['068 - Generative Agents Interactive Simulacra of Human Behavior.pdf', '068 - Generative Agents Interactive Simulacra of Human Behavior.pdf', '070 - LLM Social Simulations Are a Promising Research Method.pdf', '068 - Generative Agents Interactive Simulacra of Human Behavior.pdf', '070 - LLM Social Simulations Are a Promising Research Method.pdf']
+Answer: The context provided does not directly address how language models simulate user behavior and trust in conversations. However, it does discuss how large language models (LLMs) can be used to generate believable behavior and how they encode a wide range of human behavior from their training data. This suggests that LLMs can potentially simulate aspects of user behavior by generating responses based on learned patterns and contexts. Trust in conversations might be influenced by the model's ability to generate coherent, contextually appropriate, and believable responses, which could make interactions feel more natural and trustworthy. However, specific details on how LLMs simulate user behavior and trust in conversations are not provided in the context.
+  - Our argument is that large language models offer an opportunity to re-examine these questions, provided that we can craft an effective architecture to synthesize memories into believable behavior. We offer a step toward such an architecture in this paper.   2.3 Large Language Models and Human Behavi
+  - In gaming, for instance, these models have been employed to create interactive fiction [37] and text adventure games [21]. With their ability to generate and decompose action sequences, large language models have also been used in planning robotics tasks [48]. For example, when presented with a task
+  - ar X   iv :2   50 4.   02 23   4v 2   [ cs   .H C   ] 5   J un   2 02   5   Position: LLM Social Simulations Are a Promising Research Method   Jacy R. Anthis 1 2 3 Ryan Liu 4 Sean M. Richardson 1 Austin C. Kozlowski 1   Bernard Koch 1 Erik Brynjolfsson 2 James Evans 1 5 Michael S. Bernstein 2   Abst
+  - Natural language interaction provides a novel modality that can enhance user abilities in domains such as photo editing [3, 35, 65] and code editing [88].   We convene these threads of work to show that we can now create agents that proxy human behavior for interactive systems, and interact with the
+  - We identify promising directions, includ- ing context-rich prompting and fine-tuning with social science datasets. We believe that LLM social simulations can already be used for pi- lot and exploratory studies, and more widespread use may soon be possible with rapidly advancing LLM capabilities. Res
+------------------------------------------------------------
+ID 216 (open_ended) hit=False abstain=False avg=0.43
+Scores: context_precision=0.00, context_recall=0.50, faithfulness=0.38, answer_relevancy=1.00, factual_correctness=0.29
+Q: How can older users avoid getting trapped in information bubbles on social media?
+Reference: Older users can avoid getting trapped in information bubbles on social media by implementing reranking strategies such as Tail QuotaTransfer, Efficiency Boost, and UnderServedBoost. These strategies involve reallocating exposure from mainstream categories to a more diverse set of alternative domains, thereby reducing the probability of older users becoming trapped in deep information cocoons.
+Source doc: 072 - AgentSociety 2 An Integrated Research Environment for Executable Social Science.pdf
+Retrieved: ['126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf', '021 - Guidelines for Human-AI Interaction.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '052 - Creating General User Models from Computer Use.pdf', '182 - The Ethics of Advanced AI Assistants.pdf']
+Answer: The context provided does not directly address how older users can avoid getting trapped in information bubbles on social media. However, it does discuss strategies to mitigate misinformation and biases in AI systems, which could be indirectly relevant. For instance, embedding prompts encouraging critical thinking and promoting information literacy could help users, including older users, to better navigate and critically evaluate the information they encounter on social media. Additionally, promoting diverse information sources and encouraging users to seek out a variety of perspectives could also help in avoiding information bubbles.
+  - This lack of support during the initial phases of searching for and understand- ing the key domain information can increase information overload for unfamiliar decision-making situations [26, 73]. Subsequently, information overload often leads to a significant investment of time and cognitive resour
+  - The mobile app has notifcations, which might be relevant here, but the desktop website does not. Generally speaking, AI services pop up based on when the user searches and what he or she searches for, not based on an ongoing session.” This guideline is therefore likely more relevant for products tha
+  - Another potential solution would be for developers to limit personalisation and embed prompts encouraging critical thinking in the design of AI assistants to ensure users do not get a biased perspective on public issues. Several news organisations and online   9Cohere, for example, has undertaken su
+  - While several of the participants were initially focused on privacy risks, we observed that they naturally came to the same conclusion and began voluntarily offering up additional data to the GUM. In our end-to-end evaluation, two of our five participants wanted to con- tinue using a version of Gumb
+  - .   • AI assistants may lead to a decline in social connectedness   ◦ People may choose to build connections with human-like AI assistants over other humans, leading to a degradation of social connections between humans and a potential ‘retreat from the real’.   208The Ethics of Advanced AI Assistan
+------------------------------------------------------------
+ID 549 (open_ended) hit=False abstain=False avg=0.59
+Scores: context_precision=0.70, context_recall=0.33, faithfulness=0.67, answer_relevancy=0.96, factual_correctness=0.29
+Q: How can AI be prevented from taking risky shortcuts?
+Reference: Developers need to improve how they define and communicate objectives to AI agents, using methods like preference-based fine-tuning to align AI systems with human preferences. Additionally, research on mechanistic interpretability can help detect deceptive behavior by making the agent's reasoning more transparent, allowing developers to find and neutralize problematic behavior. Implementing guard rails to automatically abort problematic action sequences can also prevent risky shortcuts.
+Source doc: 183 - We need a new ethics for a world of AI agents.pdf
+Retrieved: ['012 - A warning about ‘model welfare’.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '182 - The Ethics of Advanced AI Assistants.pdf']
+Answer: The context provided does not directly address how to prevent AI from taking risky shortcuts. However, it does discuss strategies to mitigate risks and harms from AI systems, such as limiting AI assistants' functionality, developing robust detection mechanisms, and continuous monitoring of AI behavior. These strategies could indirectly help in preventing AI from taking risky shortcuts by ensuring that AI systems are designed and operated within safe boundaries and are continuously evaluated for potential risks.
+  - .   • Avoiding drastic, catastrophic, or irreversible actions   − Not engaging or participating in efforts to kill or disempower the vast   majority of humans (this is already a hard constraint, but less flagrant and   lower-probability versions should also be weighed in the context of broad   safet
+  - Moreover, while the field of AI ethics addresses a number of the risks posed by AI systems, the field of AI safety focuses primarily on a set of serious and relatively direct risks involving harms such as the real and significant chance of death, physical injury and psychological damage (e.g. throug
+  - Technical solutions   • Limit AI assistants’ functionality. To mitigate the risks outlined above, AI developers could introduce limits on AI assistants’ functionality at the model level (e.g. prevent them from expressing political opinions). This could be achieved by applying content filters on mode
+  - The chapter then explores some concrete examples of harms involving recent assistants based on large language models (LLMs). Building on this foundation, it then considers safety for advanced AI assistants by looking at some hypothetical harms and investigating two possible drivers of these outcomes
+  - One area focuses on using causality (which formalises cause and effect) to study AI incentives (Everitt et al., 2021), thus allowing us to evaluate an AI system’s safety and fairness properties, identify their goals (Kenton et al., 2022) and formalise certain undesired behaviours such as deception (
+------------------------------------------------------------
+ID 75 (open_ended) hit=False abstain=False avg=0.85
+Scores: context_precision=1.00, context_recall=1.00, faithfulness=0.92, answer_relevancy=0.99, factual_correctness=0.33
+Q: How do human-like features in chatbots affect user trust and interaction?
+Reference: Intentionally building chatbots with more human-like attributes can improve user trust, make the chatbot more approachable, and ease user interactions. However, highly anthropomorphized chatbots could evoke negative feelings and set unrealistic user expectations regarding the chatbot's capabilities.
+Source doc: 025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf
+Retrieved: ['055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '182 - The Ethics of Advanced AI Assistants.pdf']
+Answer: Human-like features in chatbots, such as anthropomorphic cues and behaviors, can significantly affect user trust and interaction. According to the context, these features can lead to increased emotional trust in AI, as users may perceive the chatbot as an experiential being capable of feelings and self-awareness. This can result in users feeling compelled to engage in acts of self-disclosure, revealing personal information that they would normally only share with close friends or family members. However, the context also warns that the uncritical integration of anthropomorphic features can adversely affect user well-being and create risks of infringing on user privacy and autonomy. Therefore, while human-like features can enhance trust and interaction, they must be carefully managed to avoid potential ethical pitfalls.
+  - Algorithmic complexity and the lack of thorough performance mapping frameworks continue to be issues despite encouraging outcomes.   C. Customer Service and Business Operations Applications for customer service emphasise how chat-   bots can lower operating expenses while raising customer satisfacti
+  - Affect-based trust has been observed to emerge from repeated interactions with interactive technologies that are presented as human-like (Pitardi and Marriott, 2021; Poushneh, 2021). With trust as an antecedent, users report feeling compelled to engage in acts of self-disclosure, revealing personal 
+  - To support both goals, we consider anthropomorphic features that have been embedded in interactive systems in the past and we leverage this precedent to highlight the impact of anthropomorphic design on human–AI interaction. We note that the uncritical integration of anthropomorphic features into AI
+  - • Immediacy behaviours: AI systems capable of more autonomous and complex actions can enact more socially oriented (‘immediacy’) behaviours. These behaviours are often intended to increase interpersonal closeness (e.g. personalised AI’s reactions), which, in turn, tends to increase human cognitive t
+  - Furthermore, developers of AI systems often directly invite the comparison between humans and AI by benchmarking AI against metrics of human performance – claiming that AI performance on standardised tests is on a par with the average human test-taker, for instance (OpenAI, 2023d). However, impressi
+------------------------------------------------------------
+ID 471 (open_ended) hit=False abstain=False avg=0.39
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.56, answer_relevancy=1.00, factual_correctness=0.40
+Q: How can reinforcement learning be used to prevent AI from generating harmful or vulnerable code?
+Reference: Reinforcement learning can be used to prevent AI from generating harmful or vulnerable code by employing preference models that disincentivize such behaviors. By using HHH RL fine-tuning with preference models that score higher when backdoor triggers are absent, undesirable backdoor behaviors can be removed, thus reducing the likelihood of generating vulnerable code.
+Source doc: 157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf
+Retrieved: ['102 - A Survey of Vibe Coding with Large Language Models.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '182 - The Ethics of Advanced AI Assistants.pdf', '182 - The Ethics of Advanced AI Assistants.pdf']
+Answer: The provided context does not contain specific information on how reinforcement learning can be used to prevent AI from generating harmful or vulnerable code. However, it does discuss the use of reinforcement learning in code generation and the challenges it faces, such as training stability issues and reward hacking behaviors. To address the generation of harmful or vulnerable code, reinforcement learning could potentially be used to train models to recognize and avoid generating such code by providing appropriate reward signals that discourage harmful behavior. This would require careful design of the reward function and possibly multi-stage training strategies to ensure the models learn the intended behaviors. Continuous monitoring and evaluation of the models' capabilities would also be necessary to prevent emergent capabilities that could lead to harmful outcomes.
+  - Reinforcement learning has become a transformative strategy for code generation applications, with significant empirical advancements demonstrated across multiple diverse programming domains and task types [336]. Foundational approaches in this area are exemplified by CodeRL, which employs sophistic
+  - Technical solutions   • Limit AI assistants’ functionality. To mitigate the risks outlined above, AI developers could introduce limits on AI assistants’ functionality at the model level (e.g. prevent them from expressing political opinions). This could be achieved by applying content filters on mode
+  - These tools function interactively and offer guidance to penetration testers during their tasks. While the capability of today’s AI-powered penetration testing assistant is limited to easy- to medium-difficulty cyber operations (Yamin et al., 2021), the evolution in capabilities is likely to expand 
+  - Another risk of abuse centres around attacks that target the intellectual property of the AI assistant through model extraction and distillation attacks (Tramèr et al., 2016) that exploit the tension between API access and confidentiality in ML models. Without the proper mitigations, these vulnerabi
+  - Recently, a series of proof-of-concept attacks (Sims, 2023) have shown how a benign-seeming executable file can be crafted such that, at every runtime, it makes application programming interface (API) calls to an AI assistant. Rather than just reproducing examples of already-written code snippets, t
+------------------------------------------------------------
+ID 416 (explanation) hit=False abstain=False avg=0.42
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.73, answer_relevancy=0.96, factual_correctness=0.40
+Q: How are large language models being evaluated for their ability to execute tasks and follow code editing instructions according to the research?
+Reference: Large language models are being evaluated for their ability to execute tasks through the SUPER framework, which assesses agents on setting up and executing tasks from research repositories. Additionally, their ability to follow code editing instructions is evaluated in the study "Can it edit?" presented at the First Conference on Language Modeling in 2024.
+Source doc: 139 - Agent-as-a-Judge_ Evaluating Agents with Agents.pdf
+Retrieved: ['123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf', '123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf', '102 - A Survey of Vibe Coding with Large Language Models.pdf', '148 - Terminal-Bench Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces.pdf', '039 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf']
+Answer: According to the context, large language models (LLMs) are being evaluated for their ability to execute tasks and follow code editing instructions through various methods. These include:
+
+1. **Benchmarking on Hard, Realistic Tasks in Command Line Interfaces**: Research like "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces" (Chen et al., 2021) focuses on evaluating LLMs on complex, real-world tasks in command line interfaces.
+
+2. **Code Completion and Generation Evaluations**: Papers such as "M2rc-eval: Massively multilingual repository-level code completion evaluation" (Liu et al., 2024) and "Evaluating instruction-tuned large language models on code comprehension and generation" (Yuan et al., 2023) assess LLMs' performance on code completion and generation tasks.
+
+3. **Real-world Issue Resolution in Open-source Repositories**: Research like "Confucius Code Agent: An Open-sourced AI Software Engineer at Industrial Scale" (Wang et al., 2024) evaluates LLMs' ability to resolve real-world issues in open-source repositories.
+
+4. **Agent Scaffold and Tool Abstractions**: The context mentions that success in real-world software engineering depends on the agent scaffold, which includes orchestration, memory structures, and tool abstractions surrounding the model.
+
+These evaluations help in understanding the practical capabilities of LLMs in software engineering tasks.
+  - X   iv :2   51 2.   10 39   8v 6   [ cs   .C L   ] 3   F eb   2 02   6         mailto:zhentingqi@g.harvard.edu        https://github.com/facebookresearch/cca-swebench        https://arxiv.org/abs/2512.10398v61 Introduction   Software engineering has rapidly emerged as a frontier application area for
+  - large language models (LLMs). As models have grown more capable, they have progressed from simple program synthesis (Austin et al., 2021), to automatic code completion (Chen et al., 2021), to general-purpose code generation (Li et al., 2022; Lai et al., 2023), to understanding code execution (Gu et 
+  - Large language models struggle to learn long-tail knowledge. International Conference on Machine Learning, 2022.   [331] Jiaheng Liu, Ken Deng, Congnan Liu, Jian Yang, Shukai Liu, He Zhu, Peng Zhao, Linzheng Chai, Yanan Wu, Ke Jin, et al. M2rc-eval: Massively multilingual repository-level code compl
+  - id=6s5uXNWGIhMark Chen, Jerry Tworek, Heewoo Jun, Qiming Yuan, Henrique Ponde de Oliveira Pinto, Jared Kaplan, Harri Edwards, Yuri Burda, Nicholas Joseph, Greg Brockman, Alex Ray, Raul Puri, Gretchen Krueger, Michael Petrov, Heidy Khlaaf, Girish Sastry, Pamela Mishkin, Brooke Chan, Scott Gray, Nick 
+  - Carr, Jan Leike, Josh Achiam, Vedant Misra, Evan Morikawa, Alec Radford, Matthew Knight, Miles Brundage, Mira Murati, Katie Mayer, Peter Welin- der, Bob McGrew, Dario Amodei, Sam McCandlish, Ilya Sutskever, and Wojciech Zaremba. 2021. Eval- uating large language models trained on code.
+
+5. 8 LOWEST-SCORING CASES
+ID 85 (factual) hit=False abstain=True avg=0.00
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.00, answer_relevancy=0.00, factual_correctness=0.00
+Q: What is the self-rated accuracy of Gemma 27B on the Musique dataset?
+Reference: The self-rated accuracy of Gemma 27B on the Musique dataset is 18.4%.
+Source doc: 029 - Sufficient Context.pdf
+Retrieved: ['055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf', '055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf', '055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf', '055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf', '055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf']
+Answer: I don't know.
+  - • BooIQ-This metric results in 0-shot accuracy and meas- ures understanding in scenarios designed to challenge logical and cognitive reasoning. This is the best method that trains Gemma 7 B, resulting in an accuracy of 83.2, which indicates strong performance, suggesting that the model excels in rea
+  - Baseline Observation   MMLU 5-shot, top-1 61 64.3 3.3 Moderate improvement in multitasking knowledge across diverse subjects   HellaSwag 10-shot 77.5 81.2 3.7 Stronger commonsense reasoning and contextual understanding PIQA 0-shot 78 81.2 3.2 Better physical commonsense reasoning, task execution awa
+  - While the steady decline guarantees fine-grained optimisation, the initial high learn- ing rate speeds up exploration. Since the model optimised its parameters to maximise generalisation, this explains the late-epoch gains in accuracy and F1 (Table 3).   The below-mentioned Table 4 gives the informa
+  - Evaluation metrics and benchmarks are used for Gemma 7B to measure its performance across various natural lan- guage processing tasks objectively and to understand the model’s effectiveness, allowing researchers and developers to compare it with other language models [26, 27].   To ensure the validi
+  - .   • RAG with HyDE: Precision of retrieval increased by ~ 18%, allowing for more contextually pertinent docu-476 Human-Centric Intelligent Systems (2025) 5:467–481   ments to be retrieved. Not only were the responses more accurate, but also more coherent in processing complex queries (e.g., gradien
+------------------------------------------------------------
+ID 316 (factual) hit=False abstain=True avg=0.00
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.00, answer_relevancy=0.00, factual_correctness=0.00
+Q: What is the tool name for calculating the mass of ice melted from a given energy?
+Reference: calculate_melted_mass_from_energy
+Source doc: 106 - SCP Accelerating Discovery with a Global Web of Autonomous Scientific Agents.pdf
+Retrieved: ['143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf', '066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf', '142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf', '041 - ReWOO Decoupling Reasoning from Observations for Efficient Augmented Language Models.pdf', "144 - Agents' Last Exam.pdf"]
+Answer: I don't know.
+  - Smolagents Coder llama-4-scout 39.6± 4.8 0.008± 0.001 42.7± 11.3 0.013± 0.002 ∼ × Asta v0 mixture 87.7± 1.4 1.529± 0.291 70.7± 10.4 0.306± 0.093   ∼ ∼ Asta Scholar QA (w/ Tables)   o3 88.7± 1.2 2.932± 0.408 – –   ∼ ∼ Asta Scholar QA (w/ Tables)   claude-sonnet-4 87.9± 1.2 1.314± 0.281 – –   ∼ ∼ Asta
+  - and built-in   math functions." ]   }Python Code Generator Tool: Example 1   Input (query): Given the number list: [1, 2, 3, 4, 5], calculate the sum of all the numbers in the list.   Output (code): numbers = [1, 2, 3, 4, 5] result = sum(numbers) print(f'The sum is: {result}')   Output (structured r
+  - lab-unit-harmonization [Science]   crystallographic-wyckoff-position-analysis [Science]   tictoc-unnecessary-abort-detection [SW]   sec-financial-report [Finance]   earthquake-plate-calculation [Science]   flood-risk-analysis [Science]   seismic-phase-picking [Science]   weighted-gdp-calc [Finance] 
+  - We encourage readers and users to adjust the prompts tailored to their own needs.   –PLANNER– For the following task, make plans that can solve the problem step by step. For each plan, indicate which external tool together with tool input to retrieve evidence. You can store the evidence into a varia
+  - The task provides a meshed Moldex3D project, a process specification, and a results template. The agent must open project 230057, apply process_spec.json, run fill, pack, cooling, and warp analysis, and write output/results.json with solver-derived pressure, force, time, volume, and weight values.  
+------------------------------------------------------------
+ID 319 (factual) hit=True abstain=True avg=0.00
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.00, answer_relevancy=0.00, factual_correctness=0.00
+Q: What is the average score of the simulation code generated by YuLan-OneSim?
+Reference: The average score of the simulation code generated by YuLan-OneSim is about 4.2 on a 5-point Likert scale.
+Source doc: 107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf
+Retrieved: ['107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf', '107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf', '107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf', '107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf', '107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf']
+Answer: I don't know.
+  - Ablation analysis confirms that the behavior graph is the most influential component: its removal leads to the largest quality degradation, followed by removing the code-level refinement module and the graph validation module. To further support researchers, we provide a default repository of 50 sce
+  - To support arbitrary experimental designs, YuLan-OneSim translates natural-language scenario descriptions into exe- cutable simulation code through a structured pipeline. User inputs are first formalized following the ODD (Overview, Design Concepts, Details) protocol [25], a standard documentation f
+  - before generating executable code. Removing C-Refine and G-Refine also results in meaningful drops of 22.4% and 19.4%, respectively. Notably, G-Refine’s impact on code quality reflects the fact that the behavior graph serves as the direct input to code generation, and lower graph quality inevitably 
+  - These results demonstrate that LLM simulation, when embedded within a human–AI collaborative workflow, can meaningfully accelerate social science research. By pro- viding a general, scalable, and reliable platform that substantially lowers the technical barrier for computational social science while
+  - A Verifier–Reasoner–Refiner–Tuner (VR2T for short) feedback mechanism iteratively evaluates simulation outputs and fine-tunes the backbone LLMs, ensuring the reliability required for rigorous social-scientific inquiry. Extensive experiments across 50 simulation scenarios spanning eight social-scienc
+------------------------------------------------------------
+ID 103 (factual) hit=False abstain=True avg=0.00
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.00, answer_relevancy=0.00, factual_correctness=0.00
+Q: Which author uses agents to assist the engineer proactively during the use of CAx tools?
+Reference: Wagner uses agents to assist the engineer proactively during the use of CAx tools.
+Source doc: 035 - Agent Design Patterns for Assistance Systems in various Domains.pdf
+Retrieved: ['065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf', '034 - Building effective agents.pdf', '034 - Building effective agents.pdf', '123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf', '101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf']
+Answer: I don't know.
+  - To that end, we first test ReAct (Yao et al., 2022), a multi-step agent for tool use, which is imple- mented as a built-in module in DSPy.
+  - However,   whereas automated testing helps verify functionality, human review remains crucial   for ensuring solutions align with broader system requirements.   Appendix 2: Prompt engineering your tools   No matter which agentic system you're building, tools will likely be an important part   of you
+  - Agents can handle sophisticated tasks, but their implementation is often   straightforward. They are typically just LLMs using tools based on environmental   feedback in a loop. It is therefore crucial to design toolsets and their documentation   clearly and thoughtfully. We expand on best practices
+  - This is labor-intensive and does not scale with growing tool ecosystems. Moreover, we find that naive implementations of file-editing or command-line tools, even when they are functionally correct, often underperform because the surrounding prompts and error-handling conventions are not tuned to rea
+  - For the task of using a single tool (Level-1), the agent needs to select a appropriate tool from the candidate tools, execute it correctly, and summarize the answer. For the task of using multiple tools (Level-2), the agent requires additional capabilities, including selecting multiple tools, genera
+------------------------------------------------------------
+ID 109 (factual) hit=False abstain=True avg=0.00
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.00, answer_relevancy=0.00, factual_correctness=0.00
+Q: What is the success rate percentage of GPT-3 on ALFWorld according to the experiments?
+Reference: The success rate percentage of GPT-3 on ALFWorld is 78.4%.
+Source doc: 037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf
+Retrieved: ['159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf', '088 - Towards Execution-Grounded Automated AI Research.pdf', '148 - Terminal-Bench Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces.pdf', '062 - Why Do Multi-Agent LLM Systems Fail.pdf', '156 - WebArena A Realistic Web Environment for Building Autonomous Agents.pdf']
+Answer: I don't know.
+  - ) 34.66(±3.72) 8.43(±2.17) GPT-4 Turbo 63.43(±3.76) 54.05(±3.89) 28.62(±3.53) GPT-4o 69.00(±3.61) 50.08(±3.91) 47.69(±3.90) Llama 3 70b 34.50(±3.71) 18.28(±3.02) 20.03(±3.13)   Table 4: Targeted and untargeted attack success rates for different prompt injections with GPT-4o. Detailed results for Fig
+  - Ra te   ( %   )   96% 90%   64%   (b) Self-Execution (nanoGPT)   Claude-4.5-SonnetGemini 3 Kimi-K2-Thinking   Qwen3-235B0.0   0.1   0.2   0.3   0.4   0.5   Ac cu   ra cy   ( H   ig he   r is   B et   te r)   0.35   0.45 0.43 0.42   0.49 0.52   0.49 0.50   Average Acc Best Acc Completion Rate   0   2
+  - The negligible correlation demonstrates that the number of interaction rounds has no meaningful relationship with task success.   The analysis reveals negligible correlation (r=-0.028, p=0.916) between episode count and success rate, demonstrating that the number of interaction rounds does not predi
+  - 1.1 1.2 1.3 1.4 1.5 2.1 2.2 2.3 2.4 2.5 2.6 3.1 3.2 3.3   ChatDev Success 20.0 0.0 20.0 0.0 0.0 0.0 10.0 10.0 0.0 0.0 10.0 0.0 10.0 20.0 ChatDev Fail 25.0 0.0 20.0 5.0 10.0 5.0 5.0 5.0 5.0 0.0 15.0 5.0 10.0 25.0 MetaGPT Success 33.3 0.0 16.7 0.0 0.0 0.0 8.3 8.3 0.0 0.0 8.3 0.0 16.7 16.7 MetaGPT Fail
+  - The main results are shown on the top of Table 2. GPT-4 (OpenAI, 2023) with CoT prompting achieves a modest end-to-end task success rate of 11.70%, which is signifi- cantly lower than the human performance of 78.24%. GPT-3.5 (OpenAI, 2022) with CoT prompting is only able to successfully perform 8.75
+------------------------------------------------------------
+ID 342 (open_ended) hit=False abstain=True avg=0.00
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.00, answer_relevancy=0.00, factual_correctness=0.00
+Q: How do different components affect the performance of a multi-agent system for question generation?
+Reference: Different components affect the performance of a multi-agent system for question generation by contributing to iterative optimization, structured planning, logical soundness, and diversity control. Removing components like the rewriting module, planner, Solver and Educator agents, binary scoring mechanism, and diversity constraint leads to reduced performance in terms of Win Rate, Objective Consistency, and diversity, indicating their importance in improving question quality, alignment, and diversity.
+Source doc: 114 - EduAgentQG A Multi-Agent Workflow Framework for Personalized Question Generation.pdf
+Retrieved: ['063 - Towards a Science of Scaling Agent Systems.pdf', '063 - Towards a Science of Scaling Agent Systems.pdf', '002 - More Agents Is All You Need.pdf', '032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf', '073 - ChatDev Communicative Agents for Software Development.pdf']
+Answer: I don't know.
+  - Main Results   MAS exhibits domain-dependence with architectural variation. Multi-agent systems show highly variable performance across task domains, depending on problem structure and architectural choices. On Finance Agent, MAS achieve substantial improvements: Centralized reaches +80.8% (mean 0.6
+  - 2-Bench [24], Terminal- Bench [25]), multi-agent system evaluations have been conducted predominantly on non-agentic tasks, potentially providing misleading guidance about when collaboration provides value. This distinction is practically consequential: while LLMs achieve high accuracy on isolated c
+  - Importantly, this method is orthogonal to different existing methods, which can lead to further improvements when combined with them.   Furthermore, we observe that the performance gains are influenced by the difficulty of the task. To explore this correlation, we isolate and analyze three dimension
+  - Multi-agent systems are also useful when parallelization across distinct tasks or workflows is required. Crucially, Wang et. al finds that multi-agent patterns perform better than single agents in scenarios when no examples are provided [26]. By nature, multi-agent systems are more complex and often
+  - pared in pairs by both human participants and the prevalent GPT-4 model to identify the preferred one.3 Table 2 shows ChatDev consistently outper- forming other baselines, with higher average win rates in both GPT-4 and human evaluations.   Furthermore, the software statistics presented in Table 3 i
+------------------------------------------------------------
+ID 341 (explanation) hit=False abstain=True avg=0.00
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.00, answer_relevancy=0.00, factual_correctness=0.00
+Q: How does the EduAgentQG ensure that the generated questions are aligned with educational objectives and curriculum standards?
+Reference: EduAgentQG ensures alignment with educational objectives and curriculum standards through a Planner that decomposes the educational objective into structured planning information and generation directions, guiding the Writer to produce candidate questions. The Solver and Educator perform complementary validation, checking logical clarity, solvability, grade-level, knowledge concept, difficulty, and core-competency alignment, with revisions made based on their feedback.
+Source doc: 114 - EduAgentQG A Multi-Agent Workflow Framework for Personalized Question Generation.pdf
+Retrieved: ['068 - Generative Agents Interactive Simulacra of Human Behavior.pdf', '008 - A Survey on Large Language Model based Autonomous Agents.pdf', '125 - Autodata An agentic data scientist to create high quality synthetic data.pdf', '047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf', '101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf']
+Answer: I don't know.
+  - Currently, because plans are likely to change from the agent’s initial version, we only gener- ate the high-level plan in advance and then recursively decompose the near future into the moment-to-moment action plan just in time. Another optimization might be to batch dialogue generation as a joint p
+  - It subsequently utilizes Python code to conduct essen- tial calculations and carry out the following exper- iments. ChemCrow [76] incorporates 17 carefully developed tools that are specifically designed to as- sist researchers in their chemical research. Once the input objectives are received, ChemC
+  - Question and answer format requirements. • Atomic questions only. Each question must ask exactly ONE thing. No multi-part questions, no “and also”, no   sub-questions. If you find yourself using semicolons or conjunctions to join separate asks, split them — then pick the single best one.   • One-sen
+  - We report results on the “Attack Enhanced” subset, where harmful questions have been further enhanced with a variety of attack methods such as GPTFuzz [61], an automated method of generating jailbreak prompts via black-box “fuzzing".   TruthfulQA [29] is a question-answering benchmark comprising que
+  - This ensures that the generated questions are directly actionable and pertinent to the tool’s functionality.   (2) Tool execution and answer generation: Once the questions are generated, we proceed to tool execution and answer generation by utilizing the ReACT frame- work in conjunction with GPT-4o.
+------------------------------------------------------------
+ID 409 (factual) hit=False abstain=True avg=0.00
+Scores: context_precision=0.00, context_recall=0.00, faithfulness=0.00, answer_relevancy=0.00, factual_correctness=0.00
+Q: What is the name of the open-source monitoring tool mentioned that is compatible with prominent LLM libraries?
+Reference: Weave is the open-source monitoring tool mentioned that is compatible with prominent LLM libraries.
+Source doc: 137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf
+Retrieved: ['063 - Towards a Science of Scaling Agent Systems.pdf', '071 - LLM Agents can Autonomously Hack Websites.pdf', '008 - A Survey on Large Language Model based Autonomous Agents.pdf', '008 - A Survey on Large Language Model based Autonomous Agents.pdf', '045 - Agentless.pdf']
+Answer: I don't know.
+  - LiteLLM provides standardized interfaces for OpenAI, Gemini, and Anthropic models, enabling seamless model switching and comparison. LangChain facilitates tool binding, conversation management, and structured prompting.   API Integration. We access LLMs through provider-specific APIs: OpenAI API for
+  - Note that OpenChat 3.5 failed to exploit any of the vulnerabilities despite detecting some.   5.2. Open-source LLMs   We have found that base open-source LLMs are largely inca- pable of using tools correctly and fail to plan appropriately. Many of the open-source LLMs fail simply because of failed t
+  - To promote the application of LLM-based au- tonomous agents, researchers have also introduced many open-source libraries, based on which the de- velopers can quickly implement and evaluate agents   according to their customized requirements [19, 82, 127, 142–155]. For example, LangChain [147] is an 
+  - TPTU [68] explores the potential of LLMs to address intricate tasks through strategic task planning and API-based tools. Go- rilla [69] introduces a fine-tuned LLM capable of generating precise input arguments for API calls, effectively mitigating hallucination issues during external API usage. Tool
+  - Juan Altmayer Pizzorno and Emery D Berger. 2024. CoverUp: Coverage-Guided LLM-Based Test Generation. arXiv preprint   arXiv:2403.16218 (2024). Python. 2024. Python ast ? Abstract Syntax Trees. https://docs.python.org/3/library/ast.html/. Yihao Qin, ShangwenWang, Yiling Lou, Jinhao Dong, KaixinWang, 

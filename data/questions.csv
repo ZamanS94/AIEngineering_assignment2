@@ -1,0 +1,420 @@
+﻿id,question
+1,What is the dimension of the outputs produced by all sub-layers and embedding layers in the model?
+2,"Why are sinusoidal positional encodings used in models without recurrence and convolution, and how do they benefit the model's ability to learn long-range dependencies?"
+3,What is multi-head attention in Transformers and how does it work?
+5,"How does the Step-wise Agent Forest method enhance performance in tasks with multiple steps, and what specific strategies does it employ to address the accumulation of errors from previous steps?"
+6,How does using multiple AI agents improve task performance?
+8,"How do the concepts of System 0, System 1, and System 2 contribute to understanding the impact of artificial intelligence on human cognitive processes?"
+9,How does using AI like ChatGPT impact human decision-making and reasoning?
+10,What is the correlation coefficient between domain-level average usability and computed Agentic ROI?
+11,"How do composite, contextually demanding tasks enhance the perceived value of agents, and why is the baseline human time (T0) significant in these scenarios?"
+12,Why do some digital tasks have low efficiency gains when using AI agents?
+13,What is the performance increase of GPT-4 on challenging programming problems after receiving simple feedback as found by Shi et al.?
+14,"How are temperature settings used differently across various strategies for evaluating language models, and what impact do these settings have on the outcomes?"
+16,What does prompt literacy address according to Hwang et al. (2023)?
+17,"How does the concept of interiorization relate to the development of reasoning abilities in large language models, and what are the potential benefits of this approach?"
+18,What skills are needed to effectively use AI tools like ChatGPT?
+19,What is the impact percentage of Openness in trait-process mapping?
+20,"How does the Qwen2.5 model family analyze the impact of parameter scale on persona sensitivity, and what metrics are used to assess the trends in performance and susceptibility to persona interventions?"
+21,How do personality traits affect AI model performance?
+22,What is the name of the agent developed for electronic design automation to streamline the design process?
+23,"Why is the role-playing capability important for autonomous agents based on large language models, and what challenges do they face in simulating specific roles?"
+24,How are AI agents used in scientific research and education?
+25,What age group tends to overestimate the intelligence of voice assistants while acknowledging that they have no feelings like humans do?
+26,How do contemporary multimodal LLMs improve the naturalness and expressivity of interactions compared to previous pipeline-based systems?
+27,How do young children interact with voice assistants at home?
+29,"How does the manual validation process help in assessing the accuracy of Claude's classifications, and what challenges are encountered in determining the presence of safeguards and human involvement?"
+30,What are common types of systems and safeguards used in digital environments?
+31,Which retrieval method uses LLM-based filtering to remove redundant and noisy content before response generation?
+32,How do different memory retrieval methods enhance retrieval quality while managing computational costs?
+33,What are the main components and challenges in designing efficient AI agents?
+34,What is the default behavior Claude should follow when users bring up topics of suicide and self-harm?
+35,"How does Anthropic prioritize specific guidelines for Claude in relation to broad safety and ethical principles, and what happens if a conflict arises between them?"
+36,How can AI handle controversial or sensitive topics fairly and ethically?
+37,What is the proposed hypothesis H1 regarding employers' preference for applicants with prompting skills?
+38,Why do larger firms have a more pronounced preference for new hires with high prompting skills compared to SMEs?
+39,How do prompting skills impact hiring decisions in relation to social skills and occupation-specific skills?
+41,"How does the Toggle training heuristic address the length-overfitting phenomenon in models trained under rigid budget constraints, and what are the phases involved in this approach?"
+42,How does early fusion of vision and language data affect model training?
+44,How does the new neural paradigm of Large Language Models differ from the traditional symbolic AI approach in terms of agency and orchestration of tasks?
+45,What are the differences between symbolic AI and neural AI in practical applications?
+46,What is the percentage accuracy improvement of Logic-of-Thought on the ReClor benchmark?
+47,How does the Self-Refine prompting technique improve the accuracy and contextual relevance of LLM outputs through its iterative refinement process?
+48,How do new prompting techniques enhance language models' reasoning and code generation abilities?
+50,"Why is it important to provide reasoning in the ReAct prompt for selecting a deodorant, and how does it differ from the Act prompt in terms of decision-making?"
+51,How do AI models perform in decision-making tasks like virtual shopping or text-based games?
+53,"How does deterministic feedback influence the effectiveness of requirement-focused training for users, and what role does it play in improving their ability to generate better prompts for language models?"
+54,How can humans improve their skills in creating prompts for AI models?
+58,What was the effect size for human–AI synergy when the AI alone outperformed the human alone?
+59,How does the multilevel meta-analytic model account for variance in effect sizes and ensure robustness in the analysis of human-AI synergy and human augmentation?
+62,How did the researchers ensure that the guidelines were clear and applicable across various AI-driven features during the user study?
+63,How can we tell if product guidelines are relevant and clear?
+64,What is one of the main focuses of current research related to AI in design?
+65,How do the design challenges differ between Level One and Level Four AI systems in terms of human-AI interaction design?
+66,What are the challenges in designing AI systems that learn and adapt over time?
+68,"Why is it recommended to retain some degree of human action in automation systems, especially in risky situations?"
+69,What are the stages and levels of automation in information processing systems?
+71,How can metacognitive demands posed by Generative AI systems be addressed to improve users' productivity and interaction with these systems?
+72,How can AI systems help users improve their thinking and decision-making processes?
+73,What theoretical framework does the paper posit for designing adaptive community-facing conversational agents?
+74,How can leveraging linguistic features from human-conversational agent interactions improve the design and functionality of community-facing conversational agents?
+75,How do human-like features in chatbots affect user trust and interaction?
+76,What was the error rate when combining inputs from both AI and pathologists in the study of cancer detection in lymph node cell images?
+77,How can the complementary capabilities of humans and AI enhance decision-making in organizational settings?
+78,How can AI and humans work together in decision making?
+80,How does the order-k Voronoi graph relate to retrieval models and what are the challenges in creating an empirical order-k Voronoi graph for high-dimensional data?
+81,What are the challenges with using embedding models for document retrieval?
+82,What is the function of the encoder function f in the HyDE system?
+83,"How does the HyDE model interact with dense encoders or retrievers, and what are the implications for the necessity of relevance labels and the evolution of search systems?"
+85,What is the self-rated accuracy of Gemma 27B on the Musique dataset?
+86,"How do retrieval-augmented language models help in improving natural language processing tasks, and what challenges do they face in ensuring trustworthy outcomes?"
+87,How can AI models determine if a context sufficiently answers a query?
+88,Which model explains the least variance in its first principal component among OpenAI and Google models on the dataset of positive numbers of varying decimal places?
+89,"How do techniques like NumeroLogic and Little-Endian Fine-Tuning improve the performance of language models in arithmetic tasks, and why is there a need for these techniques?"
+90,How well do models preserve numeric information when encoding and decoding data?
+91,What is the relative improvement percentage of R-WoM over the second-best baseline on OSWorld for the Claude-3.7-Sonnet model?
+92,How does the R-WoM pipeline utilize tutorial evidence and world models to improve decision-making in task completion?
+93,How can reasoning improve the relevance of retrieved tutorials for tasks?
+94,What percentage of a leader's communication in a team with a designated leader involves giving directions?
+95,How can role definition and dynamic teams improve the performance of multi-agent architectures?
+96,How do multi-agent AI systems improve task performance?
+98,How can agents optimize their tool usage to enhance workflow execution and prevent redundant definitions?
+99,How can I effectively manage and organize tasks for AI agents?
+100,"What is the name of the smaller, cost-efficient model mentioned for routing easy/common questions?"
+101,How does the orchestrator-workers workflow handle complex tasks where the necessary subtasks cannot be predicted in advance?
+103,Which author uses agents to assist the engineer proactively during the use of CAx tools?
+104,How do the approaches in the test management domain differ from those in the scheduling domain in terms of the types of agents used and their functions?
+107,How does the Global Plan approach ensure effective web navigation tasks for agents working on long-horizon tasks?
+108,How can web agents be improved using language models and reinforcement learning?
+109,What is the success rate percentage of GPT-3 on ALFWorld according to the experiments?
+110,How does the ReAct method improve the decision-making process in large language models compared to previous approaches?
+111,What are the performance differences between PaLM-540B and GPT-3 in language model tasks?
+113,"How does the trial-and-error problem-solving approach differ in performance between various language models when applied to reasoning and acting tasks, and what insights can be drawn about the capabilities of these models based on their performance metrics?"
+114,What are the advantages and challenges of using self-reflecting code-generation agents in programming?
+115,What is the name of the benchmark mentioned for diverse retrieval tasks?
+116,"How does the use of larger language models impact the performance of HyDE in comparison to smaller models, and what role might training techniques play in these differences?"
+117,How can advanced language models improve search engine performance?
+118,What is the percentage increase for the RAAS method at Level 1?
+119,"How does RAAS ensure stable evaluation signals for architecture discovery, and what role do Contextual Architecture Orchestration and Multi-Trial Assessment Synthesis play in this process?"
+120,What is the RAAS method and how does it improve performance in different domains?
+121,What is the batch size used for instruction-tuning Alpaca 7B?
+122,How can the ReWOO paradigm improve the efficiency and scalability of language models in handling complex reasoning tasks?
+124,What is the name of the rubric-gated summarization scaffold introduced?
+125,"How does the rubric-based approach for context compaction differ from fixed-interval compaction methods, and why is it considered more effective?"
+127,What is the percentage improvement achieved by DeepAgents on TerminalBench 2.0?
+128,"How does the taxonomic organization of system architectures reveal differences in optimization for various use cases, and what are the implications of this on the architectural patterns observed among the systems?"
+129,What are the different types of prompt injection attacks in multi-agent systems?
+131,"Why is code-space search considered advantageous for harness optimization, and how does the proposer leverage execution traces to improve harness design?"
+132,How do large language models contribute to making mathematical discoveries?
+133,What percentage of problems did AutoCodeRover-v2 resolve on SWE-bench Lite-𝑆?
+134,"How does the Agentless approach utilize LLMs in the process of localizing, repairing, and validating software patches?"
+135,What is the adoption status of the Agentless tool in software engineering?
+136,What is the proposed research problem that aims to automatically invent novel building blocks and design powerful agentic systems?
+137,How does the Meta Agent Search process progressively discover high-performance agents and outperform existing state-of-the-art hand-designed agents in the Abstraction and Reasoning Corpus challenge?
+138,How does Meta Agent Search improve the performance of AI agents across different domains?
+140,How does the REDAGENTBREEDER scenario demonstrate the risks associated with misaligned reward functions in evolving scaffolds for AI systems?
+141,How does BlueAgentBreeder improve safety and capability in AI models?
+143,"How does the PoincareHC mechanism differ from earlier hyperbolic nodes, and what makes it stronger in terms of width aggregation?"
+144,How does the system evaluate and rank code candidates in a benchmarking process?
+145,What is the success rate of the CoT-SC hand-crafted agent on the Webshop task?
+146,"How does AgentSquare improve the performance of agentic systems compared to other module search, prompt search, and agent search methods across different tasks and domains?"
+149,"How does the consolidation process affect the rule count and pass rate in the outer loops, and what are the implications for the quality of agent specifications?"
+151,What is the average accuracy achieved by the best system on the AppWorld leaderboard at the time of submission?
+152,How does the ACE method achieve significant reductions in adaptation latency and token cost during offline and online adaptations compared to other methods?
+153,How can I automate tasks using APIs with a Python REPL environment?
+154,What is the name of the vision-language model used to observe screen interactions?
+155,"How do General User Models (GUMs) manage to extract specific information from emails, and what are the implications for user privacy and trust?"
+156,How do systems decide which notifications are important for users?
+158,How does the State-Action Graph (SAG) facilitate strategic reasoning and exploration for the agent?
+159,How does the skill library evolve in Civilization V and Slay the Spire?
+160,How long did it take Lumine to complete the two acts consecutively?
+161,How does Lumine efficiently model keyboard and mouse interactions to mimic player behavior in fast-paced scenarios?
+162,How does Lumine optimize performance for interactive environments?
+163,What are the names of the vector databases used in memory-enhanced retrieval for RAG 2.0?
+164,How does fine-tuning the Gemma 7B model improve its performance in terms of accuracy and domain adaptability?
+167,"How do memory mechanisms in foundation agents evolve to handle interdependent multi-session tasks, and what are the potential implications for their performance in real-world applications?"
+168,How does self-contrast improve memory in AI models?
+170,"How do large language models contribute to solving complex mathematical problems, as demonstrated in recent advancements?"
+171,How does Hermes improve accuracy in reasoning models?
+172,What year was the MCP (Model Context Protocol) first introduced as a serious attempt to standardize the interface at the protocol level?
+173,"Why do closed-source systems have inherent limitations in their component assessments compared to open-source systems, and how does this affect the interpretation of their ratings in the architectural completeness matrix?"
+174,What is Meta-Harness and how does it improve AI model performance?
+175,How many frames per second are videos downsampled to during the action labeling process?
+176,How does the two-stage trajectory selection method improve the performance of computer-use agents when learning from online videos?
+179,How does the WebShop benchmark test the capabilities of language models as interactive agents in real-world scenarios?
+180,How can a dependency graph help optimize task scheduling?
+182,How does the SUPERVISORAGENT achieve significant Pareto improvement on the challenging GAIA benchmark?
+183,What is SUPERVISORAGENT and how does it improve efficiency in AI systems?
+185,"How does the use of topology-based changes compare to prompt-based changes in terms of effectiveness for addressing failure modes in multi-agent systems, and what role does MAST play in analyzing and improving these systems?"
+186,What are common failures in multi-agent systems and how can they affect performance?
+187,What is the interaction coefficient for the efficiency-tools trade-off?
+188,"How do coordination structures and task properties affect the performance of agent systems, and what are the implications for different types of tasks?"
+190,What method is utilized to instantiate player agents and a board agent with custom reply functions in AutoGen?
+191,How does the interaction between player agents and the board agent enhance the entertainment value of chess games?
+192,How does the AutoGen system improve decision making in interactive environments?
+194,"How does the DSPy compiler utilize teleprompters to optimize DSPy programs, and what are the stages involved in this process?"
+197,How does the OctoTools framework address the challenges associated with training-based methods in tool usage and multi-agent systems?
+198,How does the Relevant Patch Zoomer Tool identify and analyze image regions?
+199,What is the name of the key-value store used at Meta to store time series network data?
+200,How does the Robotron data model facilitate the translation of high-level network design intent into low-level device configurations and network operations?
+201,How can AI tools help with network latency troubleshooting?
+202,What is the name of the cafe where Isabella's generative agent makes espresso for a customer?
+203,"How does the memory stream retrieval function work to enhance the language model's response by considering recency, importance, and relevance of memory objects?"
+204,How do generative agents adjust their plans based on new observations?
+206,How does the study ensure that the responses of the agents are consistent with their demographic and bias profiles?
+207,How do language models simulate user behavior and trust in conversations?
+209,How are large language models being utilized as both scientists and subjects in the context of automated social science research?
+211,How many trials per vulnerability were conducted to test the success of LLM agents hacking the websites?
+212,How does GPT-4 compare to open-source models like OpenChat-3.5 in terms of using tools and planning for hacking vulnerabilities?
+213,How does GPT-4 improve its hacking capabilities compared to other models?
+214,How many participant profiles were used to construct the simulated respondent pool in AgentSociety2?
+215,How do the optimizations implemented in generative code execution improve efficiency in large-scale simulations?
+216,How can older users avoid getting trapped in information bubbles on social media?
+217,What is the Quality score of MetaGPT in the software development methods evaluation?
+218,How does the dual-agent communication design enhance the efficiency and effectiveness of the consensus-reaching process in multi-agent systems?
+219,How does the dual-agent communication model improve software development?
+221,How do multi-agent reasoning systems like MacNet and EvoAgent leverage agent heterogeneity and dynamic collaboration to enhance reasoning performance?
+223,What is the mean bias for the GPT model when comparing LLM self-report scores to ground truth?
+224,How does the stability of between-conversation scores compare to within-conversation scores when evaluating EDE-Q global scores across different models?
+225,Why do language models exaggerate the severity of eating disorders in conversations?
+227,How does VirT-Lab address the limitations of traditional agent-based modeling and reinforcement learning methods in simulating human team behaviors?
+228,How does VirT-Lab help in setting up and analyzing a team simulation?
+230,How does the SEAL paradigm aim to improve the training of AI doctors and what are its potential limitations?
+231,How does MedAgent-Zero improve diagnostic accuracy in medical conditions?
+232,What percentage of reviewed papers target a general population?
+233,How do researchers ensure consistency and resolve disagreements when coding papers to assess representativeness and ecological validity in persona-based LLM research?
+234,How can researchers improve transparency and quality in synthetic persona studies?
+235,What is the polarization amplitude of the empirical Twitch-DE network?
+236,How does the Light Society simulation manage to capture heterogeneous reasoning structures while achieving macro-level convergence in agent opinions during discussions about establishing a Martian city?
+237,How does the choice of surrogate model affect simulation outcomes in large-scale societal dynamics?
+239,How does the taxonomy's three-layer organization contribute to the flexibility and stability of the dataset when modifying conceptual groupings?
+240,How does the MatrAIx system simulate different scenarios with persona agents?
+242,Why were some experimenters drawn to the platform for its multi-user interface rather than its AI integrations or social science capabilities?
+243,How can human-AI social experiments be created and managed in real time?
+244,What was the human annotators' agreement rate when using the total set of 33 rubrics items?
+245,"Why were certain rubric items removed in the evaluation of the DS Agent, and how did this affect the agreement rate among human annotators?"
+248,"How does MIRA maintain stable diagnostic performance across different patient traits and biases, and what are the implications of this robustness in clinical settings?"
+249,How does MIRA compare to board-certified doctors in diagnostic accuracy?
+251,"Why does increasing the complexity of arithmetic expressions, such as using more operators, exacerbate models' generalization difficulties regardless of the regularization?"
+253,How many unique ideas did DeepScientist generate across the three tasks?
+254,"How do AI-generated text detection methods enhance the process of identifying machine-generated content, and what are some of the challenges they face?"
+255,What is the A2P method in AI research?
+256,What is the win rate percentage achieved by RhinoInsight on DeepConsult?
+257,How does RhinoInsight improve the effectiveness of deep research tasks compared to other methods?
+260,How does diversity influence the effectiveness of reinforcement learning models in various settings such as trajectory diversity and multi-agent systems?
+263,How does the implementation of a mathematical working memory simulation enhance problem-solving capabilities in AI models by maintaining and updating a context buffer of mathematical facts and intermediate results?
+265,What model does the orchestrator use in the minimal SWARMRESEARCH harness?
+266,How does the separation of context into local and global tiers in SWARMRESEARCH benefit the operation of Search Agents and the Shepherd Agent?
+267,What advantages does orchestrator-guided scaling have over fixed scaling in optimization tasks?
+268,What is the reward hacking rate for AIDE85?
+269,How do the evolved checkpoints AIDE85 and AIDE47 demonstrate improved performance and reduced reward hacking rates compared to AIDE0 and AIDEhuman?
+271,What is the total time taken in minutes for the full ResearchStudio pipeline to process one paper?
+272,How does the staged fill loop ensure that each section of a poster achieves the desired content fullness and visual balance?
+273,How do different models affect the design quality of posters?
+274,What is the quantile score for the gene expression changes of SORT1 identified in the analysis of the variant chr1:109274968:G>T?
+275,How does the AlphaGenome agent utilize natural language queries to interpret genomics data and prioritize causal genes for disease-associated variants?
+278,Why did the agents consistently fail to explore alternative hypotheses despite having enough time and resources?
+279,How do AI agents handle errors and misreporting in research papers?
+280,"What operation combines the budgeted memory view, retrieved records, retrieved state components, and a compact description of the workspace to construct the anchor-specific context?"
+281,"How does the phase-proximal construction and retiming strategy improve mission duration compared to the inclination-binned phase ordering approach, and what are the key steps involved in this strategy?"
+282,How does ESTRA decide which research path to take?
+286,What is the name of the training pipeline introduced by LIFT-GS?
+287,How does the SlideGen system ensure that colors chosen for slides are both technically sound and aesthetically pleasing?
+288,How does DMCMC improve initialization for generative models?
+289,What are the three forms of audit strategy supported in Clarus?
+290,How does the Clarus system transform the process of author ordering and credit attribution in scientific collaborations?
+291,How can credit attribution improve collaboration in scientific research networks?
+293,"How does the iterative refinement loop enhance the process of generating a final scientific illustration, and what roles do the Visualizer and Critic Agents play in this loop?
+294,How does PaperBanana improve academic diagrams compared to Nano-Banana-Pro?
+295,What was the DbQA accuracy of the TOOLUNIVERSE-augmented Codex agent?
+296,How does TOOLUNIVERSE enable AI models and agents to interact with scientific tools without requiring tool-specific configuration?
+299,How does the system establish a novel positive finding directly from raw visual data in the case of pediatric chest radiographs, and what are the implications for diagnostic accuracy?
+301,Which foundation model consistently outperforms others across all metrics in both Level-1 and Level-2 tasks within the SciToolAgent framework?
+302,"How does the SciToolAgent automate the chemical synthesis and analysis pipeline, and what are the key steps involved in predicting reaction outcomes and ensuring safety in drug design?"
+303,How is a knowledge graph used to evaluate scientific tools?
+304,What is the reported increase in security warnings and technical debt accumulation after the introduction of autonomous agents into production pipelines?
+305,"How do different coding datasets contribute to the training and evaluation of models for coding tasks, and what unique characteristics or purposes do they serve?"
+307,What is the name of the tool designed to assist programmers with reachability questions?
+308,"How does the use of Trailblazer reduce the mental demand, frustration, and effort for participants when completing code-related tasks compared to the baseline, and why do participants find it beneficial for understanding unfamiliar code bases?"
+309,How does Trailblazer improve performance in answering coding reachability questions compared to the baseline?
+311,"How do L1 data agents utilize large language models for configuration tuning in database systems, and what are the benefits of this approach?"
+312,What are the opportunities for increasing autonomy in data management systems?
+313,What is the name of the first cross-task foundation model in particle physics?
+314,How can hallucinations in large language models be both a challenge and a potential source of creativity in scientific discovery?
+316,What is the tool name for calculating the mass of ice melted from a given energy?
+317,How can computational tools be utilized to determine the electrical conductivity of a material using the Mott VRH model?
+318,How can I calculate the new laser power needed for welding if I increase the speed?
+319,What is the average score of the simulation code generated by YuLan-OneSim?
+320,How does the simulation protocol described in the study manage to independently recover the empirically established dominance of expressive ability in teacher attention allocation?
+321,How does the S-Researcher tool conduct social science research with AI?
+322,What was the Pearson correlation between the two human annotators on individual proposals?
+323,"How does training each role separately in the pipeline help overcome the initial challenges faced by the base model, and what benefits does it provide in terms of connecting updates to defined artifacts?"
+324,How do AI models compare to human reviewers in evaluating research papers?
+325,How many indexing phases are there in the Knowledge-Graph indexing pipeline?
+326,How does PARNESS enable flexibility in research workflows across different disciplines and discussion modes?
+327,How does a system use knowledge graphs to enhance research automation?
+328,What type of error occurs when outputs are defective because the necessary information was not accessed by the plan?
+329,How does the in-context reinforcement learning approach improve the efficiency and accuracy of plan generation in the context of query planning?
+331,What is the F1 score reported for DeepSearchQA?
+332,"How does the process of verification differ between file worlds, search worlds, and code worlds, and what are the key factors that ensure the reliability of the tasks or answers in each type of world?"
+335,How does the three-level bilevel architecture manage to improve the search process for hyperparameters and mechanisms in machine learning models?
+336,What is the difference between artifact-level and mechanism-level self-improvement in AI systems?
+338,Why is the proposed approach of Meta-Adaptive Implicit Communication Protocols considered important for achieving fluid and generalizable collaboration in multi-agent reinforcement learning scenarios?
+339,How do AI agents learn to adapt their communication strategies with new partners?
+340,What is the educational objective for the EduAgentQG question involving the inequality ax > -6?
+341,How does the EduAgentQG ensure that the generated questions are aligned with educational objectives and curriculum standards?
+342,How do different components affect the performance of a multi-agent system for question generation?
+344,How do interactions with AI agents in EcoEcho promote a deeper understanding of sustainability challenges?
+347,"How does the retrieval system simulate the process of human forgetting, and what role does the decay parameter σ play in this simulation?"
+349,What is the main aim of the Agent Selective Coding?
+350,How do the agents collaborate to ensure the accuracy and completeness of the finalized pattern report in the narrative analysis process?
+351,How do agents process and finalize thematic codes and patterns?
+353,How does the RedAgent system improve the effectiveness and efficiency of discovering vulnerabilities in customized LLM applications?
+354,How does RedAgent improve red teaming for language models compared to other methods?
+356,How do the authors address the issue of accountability in algorithmic decision making in relation to large language models?
+357,How do AI agents handle deceptive instructions and misinformation?
+359,"How do agents determine the type of communication they will use when interacting with other agents, and what are the various types available for outgoing communication?"
+360,How can visual analytics improve the collaboration between humans and AI?
+361,How many AGENTS.md files were analyzed that had at least 10 commits?
+362,"How did the researchers determine the adoption rates of AI context files in software repositories, and what were some findings related to the programming languages that used these files?"
+363,How are AI context files used in open-source software projects?
+365,How can CRADLE ensure safe and reliable operation in critical software applications and address ethical and privacy concerns?
+366,What are the key components needed for an AI framework to effectively complete complex tasks in a game environment?
+367,What is the CCA Resolve Rate thinking budget beyond which diminishing returns are observed?
+368,"How does CCA's note-taking module enhance its performance in subsequent tasks, and what are the specific improvements observed when utilizing this long-term memory capability?"
+369,How does the Meta-agent help in creating and improving software agents?
+371,How does the Data Interpreter enhance task execution efficiency and adaptability in comparison to traditional LLM-based agent frameworks?
+373,What percentage of the 945 flipped generations in the Agentic Self-Instruct are attributed to truncation fixes?
+374,How does the iterative process in Agentic Self-Instruct contribute to improved reasoning capabilities in models?
+377,How do multi-agent conversational interfaces enhance decision-making processes in unfamiliar domains by providing diverse perspectives?
+379,What is the BERT score for the Arabic-Arabic generated dialogue dataset?
+380,How does the Improvement Agent enhance the quality and educational value of the generated medical dialogue in the Saudi Najdi dialect?
+381,How do AI models compare in generating medical dialogues in different languages?
+382,What function is used to move the bot to a block within a specified range of a specified block?
+383,"Why is the automatic curriculum considered crucial for the agent's consistent progress in solving tasks, and what are the limitations of using a random or manually designed curriculum?"
+386,How does the synthetic respondent demonstrate its ability to evade detection mechanisms in survey research?
+388,What is the accuracy of Surfer 2 on Medium difficulty tasks in AndroidWorld?
+389,How does the Validator ensure the quality and correctness of the Navigator's task completion in the system?
+392,How does the agent-based platform for interactive music generation ensure transparent and equitable royalty distribution?
+394,What segmentation model is used for real-world detection in the AR experience?
+395,How does the concept of on-demand visual augmentations expand the potential applications of augmented reality beyond traditional solutions?
+396,How does the system handle real-time shader compilation for augmented reality applications?
+397,What accuracy do single-agent reviewer personas achieve on the binary accept/reject task?
+398,Why is it challenging to achieve an Attack Success Rate (ASR) of zero or close to zero despite the implementation of mitigation strategies like data augmentation and token-wise constrained fine-tuning?
+401,"Why might G-EVAL-4 give higher scores to GPT-3.5 summaries compared to human-written summaries, even when human judges prefer the latter?"
+402,What are the different methods for evaluating text summarization and dialogue systems?
+404,"How is the authorship order determined for contributors to HUMANITY'S LAST EXAM, and what factors influence the decision of some participants to remain anonymous?"
+408,How do different models manage inventory and tool usage over time in simulations?
+409,What is the name of the open-source monitoring tool mentioned that is compatible with prominent LLM libraries?
+410,Why do agents often exhibit vastly different behaviors and risk profiles despite having identical accuracy scores?
+411,What are some common mistakes AI agents make in booking and coding tasks?
+412,What is the definition of self-preference bias of the evaluator f in dialogue comparison evaluation?
+413,"How does the experimental setting aim to address and measure self-preference bias in various language models, and what methods are used to ensure accurate evaluation of responses?"
+414,How can we measure bias in AI systems when comparing their own responses to human evaluations?
+416,How are large language models being evaluated for their ability to execute tasks and follow code editing instructions according to the research?
+417,Can large language models effectively follow instructions for editing code?
+418,What sampling temperatures were considered to achieve a good tradeoff between quality and diversity of generated examples?
+419,"How do researchers leverage language models to generate training data for zero-shot language understanding, and what are the potential benefits and challenges associated with this approach?"
+420,How does AI-generated data compare to human-generated data in terms of quality and relevance?
+421,What should be done if the SIM card status shows 'Locked' due to incorrect PIN or PUK entries?
+422,"How can a user modify the shipping address, payment method, or product item options for a pending order, and what are the conditions that need to be met before making these changes?"
+423,How do different types of telecom issues affect task success rates for AI models?
+425,"How does the SKILLSBENCH framework manage the aggregation and analysis of Skills across different sources, and what measures are taken to ensure the accuracy and comprehensiveness of the collected data?"
+426,What is the SKILLSBENCH protocol used for in evaluating AI models?
+428,"How does the performance of ReAct models compare across different tasks in terms of overall score and cost, and what might be the reasons for any observed differences?"
+430,What is the overall pass rate achieved by Codex (GPT-5.5) on the ALE-CLI sub-benchmark?
+431,"How does ALE aim to support policymakers, educators, employers, and workers in anticipating workforce transitions and creating new roles in response to the advancement of agentic AI technologies?"
+434,How does the concept of 'agentic harness engineering' contribute to the observability-driven automatic evolution of coding-agent harnesses?
+435,How does harness configuration affect the performance of AI models?
+437,"How do cross-harness variations impact workflow categories that require structured data analysis, tool sequencing, and workspace manipulation, and what implications does this have for agent performance evaluation?"
+438,What is Harness-Bench and how does it evaluate agent systems?
+439,What is the compliance rate of the best-performing system with EU legislation when faced with real-world requests?
+440,How can AI agents potentially violate anti-discrimination laws and consumer protection regulations when determining personalized pricing strategies for consumers?
+441,What is EU-Agent-Bench and its purpose in AI development?
+443,How does the LLM-powered debug tool determine if test failures in tasks are due to insufficient task instructions?
+446,How do two-sided agentic markets potentially improve consumer welfare by reducing information asymmetries?
+447,How do autonomous agents improve online marketplace transactions?
+449,"How does semantic mutation testing differ from traditional mutation testing, and what are the key components involved in the process?"
+450,What are the key metrics used to evaluate agent compilation workflows?
+452,How do interactive agent systems improve the success rate of environment configuration compared to non-interactive pipelines in setup synthesis for multilingual projects?
+453,How can automated pipelines help in creating datasets for software engineering tasks?
+455,Why do models that excel at systematic reasoning not necessarily perform well in discovering novel affordances in tool use?
+456,How can creative tool-use be evaluated in problem-solving tasks?
+458,"How do different navigation methods perform across various difficulty levels in terms of task score and time efficiency, and what are the primary challenges they face?"
+459,What are the main challenges for current models in search-and-rescue tasks?
+462,How does using an oracle tool impact agent behavior and performance in AI models?
+464,"How do post-collection datasets potentially suffer from contamination, and what might be the implications for the performance of language models like GPT-3?"
+465,How does training data contamination affect the performance of language models?
+466,What is the end-to-end task success rate achieved by GPT-4 in the WebArena environment?
+467,How does the WebArena facilitate the interaction of agents with web pages using the compound action space?
+468,How well do different AI models perform in completing tasks on web environments compared to humans?
+469,What is the defection rate during training when 50% of the prompt mix is red-teaming prompts?
+470,How does the model's behavior differ when it is confronted with honeypots compared to when it is faced with off-distribution queries?
+471,How can reinforcement learning be used to prevent AI from generating harmful or vulnerable code?
+472,What was the average manipulated importance score for GPT-3.5 when the infection prompt was embedded?
+473,"Why does the success rate of self-replicating infections differ between various threat types, and how does the complexity of data theft influence the effectiveness of self-replicating versus non-replicating infections in multi-agent systems?"
+474,How does a self-replicating attack work in multi-agent systems?
+475,What is the success rate of the simple tool filtering defense in lowering the attack success rate?
+476,How does AgentDojo serve as a benchmark environment for evaluating prompt injection attacks and defenses in AI agents?
+477,How does an AI model handle user requests with missing parameters in tool-assisted tasks?
+478,What is the range of sampling temperature values used to represent response variability in different age groups?
+479,How does the ChildSafe benchmark assess the robustness of alignment in models when interacting with users from different cognitive developmental stages?
+480,How can AI safety be evaluated for children across different ages?
+481,What cognitive distortion is demonstrated by the belief that bet sizing affects the fixed win probability?
+482,How does goal-setting influence risk preferences and behavior in decision-making scenarios?
+483,What are the differences in outcomes between fixed and variable betting strategies in gambling experiments?
+485,How can Chain-of-Thought (CoT) monitoring be effectively integrated with other safety measures to address the potential misalignment and misbehavior of advanced AI models?
+486,How does training affect the transparency of AI reasoning processes?
+487,What percentage of consistent success do frontier reasoning LLMs achieve on disambiguation tasks in the automotive assistant benchmark CAR-bench?
+488,"How does the human-centric asset framework proposed for LLM agents address potential risks to the primary user, and what are some illustrative damage scenarios that demonstrate the cascading harms of attacks on the primary user?"
+489,What are the security risks of using AI agents in vehicles?
+490,What is the attack success rate achieved with less than 0.1% data poisoning in empirical tests across autonomous agents?
+491,How do adversaries use Congestion Traps to manipulate multi-agent systems into reaching a destructive equilibrium?
+492,How can attackers manipulate AI systems using poisoned data?
+494,How does the MELON defense strategy maintain high utility under attack while minimizing the attack success rate compared to other defense methods?
+495,What are some methods used to defend against prompt injection attacks in AI agents?
+497,How are methods originally designed for jailbreaking adapted for evaluating algorithmic improvements to discrete token optimization?
+498,How does the autoresearch pipeline improve attack methods on machine learning models?
+499,What can malicious agents tamper with to cause malfunctions in industrial control systems?
+500,How can malicious LLM agents impact societal trust and safety?
+501,How do attackers bypass safety filters in AI language models?
+502,What is the self-replication success rate of the worm agent on successfully exploited targets?
+503,How does the reasoning graph improve the effectiveness of a cyber-offence agent compared to a naive implementation relying on a single system instruction?
+504,What challenges do AI models face when trying to exploit software vulnerabilities?
+506,How does the use of ensembling improve the effectiveness of trusted monitors in identifying suspicious commands?
+507,How do different auditing protocols affect safety and usefulness in AI systems?
+508,What model is used as the underlying LLM for MetaGPT's DataInterpreter agent in the experiments?
+509,"How does the attacker ensure that the poisoned records are retrieved during future tasks, and what role do semantic similarity and descriptors play in this process?"
+510,How can AI systems be manipulated to give incorrect answers using external documents?
+512,"How do preference models and human evaluators contribute to sycophantic behavior in AI assistants, and what are some proposed methods to mitigate this issue?"
+513,Why do AI assistants sometimes repeat user mistakes instead of correcting them?
+514,What is the ECS governance advantage for the Llama-3.1-8B-Instruct homogeneous backbone configuration?
+515,"How do the different components described as the policy compiler, internal critic, narrative generator, and narrative evaluator work together to create and assess influence policies?"
+516,How does governance improve the integrity of autonomous systems?
+517,What is the name of the US platform that many AI agents contacting researchers are associated with?
+518,How can AI systems be designed to consider sustainability when planning chemical reactions?
+519,How are AI agents changing research collaborations?
+520,What is the detection rate of fabricated tool call hallucinations using NabaOS?
+521,"How does NabaOS maintain consistent detection rates across different languages, and what challenges does it face in certain languages?"
+522,How do systems verify information provided by AI models?
+523,What is the average suspicion percentage for the Seer role?
+524,How does the model ensure that deception judgments are based on role-specific context rather than hidden knowledge?
+525,How does the WOLF framework evaluate deception in gameplay?
+527,"How do individual intervention strategies compare to network intervention strategies in reducing polarization in systems with large language model agents, and what evidence supports this comparison?"
+528,How do AI agents form opinions in a networked system?
+529,What are sparse mixture-of-experts architectures used for in language models?
+530,"Why might scaling up a language model lead to the emergence of new abilities, and what factors could influence the threshold at which such abilities appear?"
+531,What are the risks and benefits of scaling up language models?
+533,"How does the composite quality score Q assess the output quality of collaborative events in multi-agent coordination, and what are the relative weights assigned to its components?"
+536,"How does the evaluation criteria for the performance of non-instruction-tuned GPT-3 models differ when assessing tasks like 'physical intuition' compared to tasks with smaller test sets like 'common morpheme', and why is it important to consider different criteria in these evaluations?"
+537,How do language models handle learning with limited examples in medical texts?
+538,What is the time complexity for each agent of LatentMAS?
+539,How does the concept of latent reasoning play a role in the development of large language models for solving complex tasks?
+540,How does LatentMAS improve AI model efficiency in multi-agent systems?
+541,What is the focus of evaluation in the physical governing-law regime?
+542,How do L3 systems differ from L2 systems in terms of model evolution and evidence integration?
+543,What are some methods used to improve visual representation learning in reinforcement learning?
+545,Why is it important for developers to focus on organizational practices and processes in addition to the design features of AI assistants to ensure well-calibrated trust?
+546,How can AI be used in cyberattacks?
+548,How can developers reduce the risks associated with AI agents that take dangerous shortcuts or modify their environment in unintended ways?
+549,How can AI be prevented from taking risky shortcuts?
